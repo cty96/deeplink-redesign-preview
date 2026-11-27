@@ -1,0 +1,23 @@
+.kernelswift #ecosystem .ks-ecosystem-groups{display:grid;gap:24px}
+.kernelswift #ecosystem .ks-ecosystem-group{min-width:0;margin:0;padding:0;overflow:hidden;outline-offset:4px}
+.kernelswift #ecosystem .ks-ecosystem-track{display:flex;width:max-content;min-width:100%;justify-content:center}
+.kernelswift #ecosystem .ks-ecosystem-logos{display:flex;flex:none;gap:16px}
+.kernelswift #ecosystem .ks-ecosystem-logo{box-sizing:border-box;width:var(--ks-card-width,158px);height:80px;flex:none;display:flex;justify-content:center;align-items:center;padding:20px 17px;border:1px solid #e7edf5;border-radius:8px;background:#fff}
+.kernelswift #ecosystem .ks-ecosystem-logo img{display:block;width:123.7px;max-width:100%;height:40px;object-fit:contain}
+.kernelswift #ecosystem .ks-ecosystem-logos[aria-hidden=true]{display:none}
+.kernelswift #ecosystem .is-overflowing .ks-ecosystem-track{justify-content:flex-start;animation:ks-ecosystem-scroll var(--ks-scroll-duration) linear infinite}
+.kernelswift #ecosystem .is-overflowing .ks-ecosystem-logos{padding-right:16px}
+.kernelswift #ecosystem .is-overflowing .ks-ecosystem-logos[aria-hidden=true]{display:flex}
+.kernelswift #ecosystem .ks-ecosystem-group:hover .ks-ecosystem-track,.kernelswift #ecosystem .ks-ecosystem-group:focus-within .ks-ecosystem-track{animation-play-state:paused}
+@keyframes ks-ecosystem-scroll{to{transform:translateX(calc(-1 * var(--ks-scroll-distance)))}}
+@media(prefers-reduced-motion:reduce){
+ .kernelswift #ecosystem .ks-ecosystem-group{overflow-x:auto}
+ .kernelswift #ecosystem .is-overflowing .ks-ecosystem-track{animation:none}
+ .kernelswift #ecosystem .is-overflowing .ks-ecosystem-logos[aria-hidden=true]{display:none}
+}
+
+@media(max-width:767px){
+ .kernelswift #ecosystem .ks-ecosystem-logos{gap:8px}
+ .kernelswift #ecosystem .ks-ecosystem-logo{height:68px;padding:14px 8px}
+ .kernelswift #ecosystem .is-overflowing .ks-ecosystem-logos{padding-right:8px}
+}

@@ -20,9 +20,10 @@
   "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/shared/home-operator-motion.css?v=20261118-art-left\">",
   "<script type=\"module\" src=\"/deeplink-redesign-preview/shared/home-operator-motion.js?v=20261118-design-static\"></script>",
   "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/products/ecosystem-v21.css?v=20261117-marquee\">",
-  "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/shared/home-v2.css?v=20261118-academic-badges\">",
-  "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/shared/home-design-review.css?v=20261118-architecture-blue\">",
+  "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/shared/home-v2.css?v=20261126-larger-awards\">",
+  "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/shared/home-design-review.css?v=20261119-paper-corners\">",
+  "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/shared/home-operator-acceleration.css?v=20261123\">",
   "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/shared/home-text-colors.css?v=20261118-inverse-audit\">",
-  "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/shared/home-text-sizes.css?v=20261118-academic-layout\">"
+  "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/shared/home-text-sizes.css?v=20261126-core-hover\">"
 ].join('\n'));
 })();

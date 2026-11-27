@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480">
+<defs>
+  <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#d7e4fc"/><stop offset=".52" stop-color="#e8efff"/><stop offset="1" stop-color="#cfdffb"/>
+  </linearGradient>
+  <linearGradient id="ribbon" x1="0" y1="0" x2=".8" y2="1">
+    <stop stop-color="#9eb9ed" stop-opacity=".32"/><stop offset=".48" stop-color="#f8fbff" stop-opacity=".57"/><stop offset="1" stop-color="#a9c3f1" stop-opacity=".17"/>
+  </linearGradient>
+  <linearGradient id="fold" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#f8fbff" stop-opacity=".55"/><stop offset=".60" stop-color="#b2c9f2" stop-opacity=".25"/><stop offset="1" stop-color="#d6e5ff" stop-opacity=".4"/>
+  </linearGradient>
+  <filter id="soft"><feGaussianBlur stdDeviation="5"/></filter>
+  <radialGradient id="light"><stop stop-color="#f8fbff" stop-opacity=".50"/><stop offset="1" stop-color="#eef4ff" stop-opacity="0"/></radialGradient>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M1 1l7 4-7 4" fill="none" stroke="#326bc5" stroke-width="1.4"/></marker></defs>
+<rect width="720" height="480" fill="url(#paper)"/>
+<g transform="translate(720 0) scale(-1 1)" filter="url(#soft)">
+  <path d="M-100 60C170 45 371-65 820-114L820 2C511 41 222 133-80 206Z" fill="url(#ribbon)"/>
+  <path d="M-72 256C121 126 425 26 807-84L809-19C509 127 265 174-65 348Z" fill="url(#fold)"/>
+  <path d="M32 530C193 333 371 178 804 14L816 83C454 253 331 422 246 541Z" fill="url(#ribbon)"/>
+  <path d="M426 530C487 329 666 159 820 122L830 240C699 298 650 447 648 534Z" fill="url(#fold)"/>
+  <path d="M-23 479C79 344 200 290 309 254C147 360 123 454 83 513Z" fill="#bfd3f7" opacity=".23"/>
+</g>
+<ellipse cx="365" cy="240" rx="325" ry="225" fill="url(#light)"/>
+<g fill="none" stroke="#326bc5" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0 -4)"><rect x="106" y="205" width="35" height="18" rx="3" fill="#e9f1ff"/><path d="M148 214h21"/><rect x="114" y="244" width="35" height="18" rx="3" fill="#e9f1ff"/><path d="M156 253h21"/><rect x="122" y="283" width="35" height="18" rx="3" fill="#e9f1ff"/><path d="M164 292h21"/><path d="M169 214h14v30h23" marker-end="url(#arrow)"/><path d="M177 253v-9M185 292h-2v-48"/><path d="M240 198l39 46-39 46-39-46z"/><path d="M221 244h19M240 244l13-14M240 244l13 14M240 244h21"/><circle cx="221" cy="244" r="3.2" fill="#326bc5"/><circle cx="253" cy="230" r="3.2" fill="#326bc5"/><circle cx="253" cy="258" r="3.2" fill="#326bc5"/><circle cx="261" cy="244" r="3.2" fill="#326bc5"/><path d="M279 244h30v-109h38" marker-end="url(#arrow)"/><rect x="354" y="113" width="72" height="44" rx="4" fill="#e7efff"/><rect x="361" y="120" width="58" height="30" rx="2" fill="none"/><path d="M364.0 107v6M364.0 157v6"/><path d="M381.3333333333333 107v6M381.3333333333333 157v6"/><path d="M398.6666666666667 107v6M398.6666666666667 157v6"/><path d="M416.0 107v6M416.0 157v6"/><path d="M348 125h6M426 125h6"/><path d="M348 145h6M426 145h6"/><path d="M390.0 125v20M370 135.0h40"/><path d="M432 135h41v109"/><path d="M279 244h30v0h38" marker-end="url(#arrow)"/><rect x="354" y="222" width="72" height="44" rx="4" fill="#e7efff"/><rect x="361" y="229" width="58" height="30" rx="2" fill="none"/><path d="M364.0 216v6M364.0 266v6"/><path d="M381.3333333333333 216v6M381.3333333333333 266v6"/><path d="M398.6666666666667 216v6M398.6666666666667 266v6"/><path d="M416.0 216v6M416.0 266v6"/><path d="M348 234h6M426 234h6"/><path d="M348 254h6M426 254h6"/><path d="M371 236h38M371 252h38"/><path d="M432 244h41v0"/><path d="M279 244h30v109h38" marker-end="url(#arrow)"/><rect x="354" y="331" width="72" height="44" rx="4" fill="#e7efff"/><rect x="361" y="338" width="58" height="30" rx="2" fill="none"/><path d="M364.0 325v6M364.0 375v6"/><path d="M381.3333333333333 325v6M381.3333333333333 375v6"/><path d="M398.6666666666667 325v6M398.6666666666667 375v6"/><path d="M416.0 325v6M416.0 375v6"/><path d="M348 343h6M426 343h6"/><path d="M348 363h6M426 363h6"/><path d="M390.0 343l12 10.0-12 10.0-12 -10.0Z"/><path d="M432 353h41v-109"/><path d="M473 244h51" marker-end="url(#arrow)"/><rect x="530" y="197" width="80" height="95" rx="5" fill="#e7efff"/><path d="M546 216h46M546 233h34M546 250h46M546 267h26"/></g></g></svg>

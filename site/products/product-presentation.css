@@ -1,7 +1,7 @@
 /* Product storytelling layout: preserve source text, free the presentation from PRD formatting. */
 .format-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
 .prd-strict .product-story{padding:82px 0 96px}
-.prd-strict .product-feature-heading{text-align:center;margin-bottom:42px}
+.prd-strict .product-feature-heading{text-align:center;margin-bottom:48px}
 .prd-strict .product-feature-heading h2{font-size:34px;line-height:1.4;letter-spacing:.025em;font-weight:600;color:#182c48;margin:0}
 .product-features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 .product-feature{position:relative;display:flex;flex-direction:column;overflow:hidden;background:#f7f9fd;border:1px solid #e4ebf5;border-radius:20px;isolation:isolate;transition:box-shadow .28s,border-color .28s,transform .28s}
@@ -231,4 +231,13 @@ html body.prd-strict.training #deployment .deployment-description h3{margin-bott
  .eco-logo-slot{font-size:16px;min-height:72px;padding:18px 10px;border-radius:10px}
  .eco-partner-slots{gap:12px}
  .eco-operators:after,.eco-universities:before{display:none}
+}
+
+/* Training demo: explanations first, followed by the video. */
+html body.prd-strict.training #deployment .shared-demo { grid-template-columns:minmax(0,1fr);gap:24px; }
+html body.prd-strict.training #deployment .deployment-descriptions { grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:none;gap:16px; }
+html body.prd-strict.training #deployment .deployment-description { padding:24px;justify-content:flex-start; }
+html body.prd-strict.training #deployment .shared-demo-media { max-width:960px;justify-self:center; }
+@media(max-width:768px) {
+ html body.prd-strict.training #deployment .deployment-descriptions { grid-template-columns:1fr;gap:12px; }
 }

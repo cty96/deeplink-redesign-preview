@@ -82,7 +82,7 @@ html body #main .home-v2 #framework .architecture-v3 .feature-nodes { padding:8p
 html body #main .home-v2 #framework .architecture-v3 .feature-nodes>div { min-height:40px;padding:8px 10px; }
 html body #main .home-v2 #framework .architecture-v3 .product-surface { min-height:87px;border:0; }
 /* Latest Figma 5639:23180: seven rows per page in one rounded grey surface. */
-html body #main .home-v2 #academic>.fd-title-sy { margin-bottom:96px!important; }
+html body #main .home-v2 #academic>.fd-title-sy { margin-bottom:48px!important; }
 html body #main .home-v2 #academic .publication-page { min-height:1188px;padding:20px 0;background:#f9fafb;border-radius:20px;box-sizing:border-box; }
 html body #main .home-v2 #academic .publication-row { height:164px;min-height:164px;padding:36px 40px;grid-template-columns:120px minmax(0,1fr) 32px;gap:120px;border-radius:0; }
 html body #main .home-v2 #academic .publication-arrow { display:block;width:32px;height:32px; }
@@ -116,7 +116,7 @@ html body #main .home-v2 #framework .architecture-v3 .architecture-validation p 
 html body #main .home-v2 #framework .architecture-v3 .architecture-validation p>span:first-child { font-weight:600;line-height:16px; }
 html body #main .home-v2 #framework .architecture-v3 .architecture-validation p>span:last-child { width:24px;font-size:16px;line-height:24px;letter-spacing:8px; }
 @media(min-width:1101px){
- html body #main .home-v2 #framework.home-architecture-surface { padding-bottom:84px; }
+ html body #main .home-v2 #framework.home-architecture-surface { padding-bottom:96px; }
  html body #main .home-v2 #framework .architecture-v3 { min-height:1005px;grid-template-columns:minmax(0,950px) 74px;gap:15px;align-items:start; }
  html body #main .home-v2 #framework .architecture-v3 .architecture-layers { gap:0; }
  html body #main .home-v2 #framework .architecture-v3 .application-layer { min-height:278.78px;align-items:start; }
@@ -132,3 +132,13 @@ html body #main .home-v2 #framework .architecture-v3 .architecture-validation p>
  html body #main .home-v2 #framework .architecture-v3 .architecture-validation p { gap:8px; }
  html body #main .home-v2 #framework .architecture-v3 .architecture-validation p>span:last-child { width:auto;font-size:14px;letter-spacing:0; }
 }
+
+/* Desktop paper list has no extra space at either end. */
+@media (min-width:769px) {
+ html body #main .home-v2 #academic .publication-page { padding-block:0; }
+}
+
+/* Preserve the list container corners on the first and last interactive rows. */
+html body #main .home-v2 #academic .publication-row:first-child { border-radius:20px 20px 0 0; }
+html body #main .home-v2 #academic .publication-row:last-child { border-radius:0 0 20px 20px; }
+html body #main .home-v2 #academic .publication-row:only-child { border-radius:20px; }

@@ -53,8 +53,8 @@ html body .home-v2 #technology .el-tabs__nav-wrap::after { display:block;height:
 .home-v2 .awards-logo-marquee { overflow:hidden;position:relative;outline-offset:6px;mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent); }
 .home-v2 .awards-logo-track { display:flex;width:max-content;animation:award-logos 64s linear infinite; }
 .home-v2 .awards-logo-group { display:flex;align-items:center;gap:40px;padding-right:40px;flex:none; }
-.home-v2 .award-logo { display:grid;place-items:center;flex:0 0 200px;width:200px;height:208px;padding:14px;box-sizing:border-box;border:0;border-radius:12px;background:transparent;cursor:zoom-in; }
-.home-v2 .award-logo>img { display:block;width:100%;height:180px;object-fit:contain; }
+.home-v2 .award-logo { display:grid;place-items:center;flex:0 0 280px;width:280px;height:300px;padding:14px;box-sizing:border-box;border:0;border-radius:12px;background:transparent;cursor:zoom-in; }
+.home-v2 .award-logo>img { display:block;width:100%;height:272px;object-fit:contain; }
 .home-v2 .award-logo:hover { background:#f1f4f8; }
 .home-v2 .awards-logo-marquee:hover .awards-logo-track,.home-v2 .awards-logo-marquee:focus-within .awards-logo-track,.home-v2 .awards-logo-marquee.is-preview-open .awards-logo-track { animation-play-state:paused; }
 .home-v2 .awards-logo-marquee:focus-visible,.home-v2 .award-logo:focus-visible { outline:2px solid #0d53de;outline-offset:-3px; }
@@ -104,8 +104,8 @@ html body .home-v2 .home-vision-v2 .fd-vision .fd-content { width:100%;color:#ff
  .publication-copy { gap:10px; }.publication-copy>strong { font-size:15px;line-height:23px; }
  .publication-copy>span { font-size:12px;line-height:20px;-webkit-line-clamp:3; }
  .home-v2 .awards-logo-group { gap:20px;padding-right:20px; }
- .home-v2 .award-logo { flex-basis:160px;width:160px;height:176px;padding:12px; }
- .home-v2 .award-logo>img { height:152px; }
+ .home-v2 .award-logo { flex-basis:210px;width:210px;height:232px;padding:12px; }
+ .home-v2 .award-logo>img { height:208px; }
  html body .home-v2 .home-vision-v2 { padding:0 20px 64px; }
  html body .home-v2 .home-vision-v2 .fd-vision { padding:64px 24px;border-radius:24px; }
  html body .home-v2 .home-vision-v2 .fd-title { margin-bottom:32px; }
@@ -201,7 +201,7 @@ html body #main .home-v2 .product-v2-card:nth-child(-n+2) .product-v2-copy p { l
 .home-v2 .core-v2-item.is-expanded .core-v2-icon { position:absolute;left:calc(50% - 41.9248px);top:20px;opacity:0;transform:translateY(-70px); }
 .home-v2 .core-v2-item.is-expanded h3 { color:#000;margin-bottom:8px; }
 .home-v2 .core-v2-item.is-expanded .core-v2-tagline { color:#000;line-height:24px; }
-html body #main .home-v2 .core-v2-item .core-v2-description { margin:24px 0 0;color:rgba(18,19,22,.8);font-size:14px;line-height:24px;text-align:justify;animation:core-detail-enter 180ms ease-out; }
+html body #main .home-v2 .core-v2-item .core-v2-description { margin:24px 0 0;color:rgba(18,19,22,.8);font-size:14px;line-height:24px;text-align:left;animation:core-detail-enter 180ms ease-out; }
 @keyframes core-detail-enter { from { opacity:0;transform:translateY(4px); } to { opacity:1;transform:translateY(0); } }
 @media(max-width:768px) {
  .home-v2 .core-v2-item.is-expanded { grid-column:1 / -1;height:auto;min-height:280px;width:auto;margin:0;padding:24px;transform:none; }
@@ -212,4 +212,20 @@ html body #main .home-v2 .core-v2-item .core-v2-description { margin:24px 0 0;co
 @media(prefers-reduced-motion:reduce) {
  .home-v2 .core-v2-item,.home-v2 .core-v2-icon { transition:none; }
  html body #main .home-v2 .core-v2-item .core-v2-description { animation:none; }
+}
+
+/* Desktop section heading rhythm. */
+@media (min-width:769px) {
+ html body #main .home-v2 #products>h2 { margin-bottom:48px!important; }
+}
+
+/* Keep the desktop hit areas in flow; visual details never change hover geometry. */
+@media (min-width:769px) {
+ html body #main .home-v2 .core-v2-grid { grid-auto-rows:280px; }
+ html body #main .home-v2 .core-v2-item,
+ html body #main .home-v2 .core-v2-item.is-expanded { height:280px;min-height:0;margin:0;padding:20px 40px;transform:none; }
+ /* The icon and copy are presentation only, including their animated overflow. */
+ html body #main .home-v2 .core-v2-item > * { pointer-events:none; }
+ html body #main .home-v2 .core-v2-item.is-expanded::before { inset:-40px 12px -56px;pointer-events:none; }
+ html body #main .home-v2 .core-v2-item.is-expanded .core-v2-copy { position:absolute;top:-16px;left:36px;right:36px; }
 }

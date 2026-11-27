@@ -1,0 +1,273 @@
+#technology .operator-acceleration {
+    --oa-border: #d7d8dd;
+    --oa-inset: #f2f3f7;
+    --oa-blue: #0d53de;
+    --oa-green-inset: #edf5f0;
+    display: grid;
+    gap: 24px;
+    color: var(--dl-text-body);
+    font-size: var(--dl-type-body);
+    line-height: 1.6;
+}
+
+.operator-acceleration :is(h3, h4, h5, h6, p, ol, dl, dd, figure) {
+    margin: 0;
+}
+
+.operator-acceleration :is(h3, h4, h5, h6, figcaption) {
+    color: var(--dl-text-heading);
+    font-weight: 600;
+}
+
+.operator-acceleration .pane-title h3 {
+    margin-bottom: 8px;
+    font-size: var(--dl-type-card);
+}
+
+.operator-acceleration .oa-frame {
+    min-width: 0;
+    padding: 16px;
+    border: 1px dashed var(--oa-border);
+    border-radius: 16px;
+    background: #fff;
+}
+
+.operator-acceleration .oa-frame > h4 {
+    margin-bottom: 12px;
+    font-size: var(--dl-type-card);
+    text-align: center;
+}
+
+.operator-acceleration .oa-workflow {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 22px;
+    padding: 0;
+    list-style: none;
+}
+
+.operator-acceleration .oa-workflow > li,
+.operator-acceleration .oa-reuse > article {
+    padding: 12px 14px;
+    border: 1px solid var(--oa-border);
+    border-radius: 8px;
+    background: var(--oa-inset);
+}
+
+.operator-acceleration .oa-workflow > li {
+    position: relative;
+    text-align: center;
+}
+
+.operator-acceleration .oa-workflow > li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: calc(100% + 7px);
+    width: 7px;
+    height: 7px;
+    border-top: 1.5px solid var(--oa-blue);
+    border-right: 1.5px solid var(--oa-blue);
+    transform: translateY(-50%) rotate(45deg);
+}
+
+.operator-acceleration .oa-workflow strong {
+    display: block;
+    margin-bottom: 3px;
+    color: var(--dl-text-heading);
+}
+
+.operator-acceleration .oa-workflow span,
+.operator-acceleration .oa-note {
+    font-size: 14px;
+}
+
+.operator-acceleration .oa-results {
+    display: grid;
+    grid-template-columns: minmax(0, 1.85fr) minmax(270px, 1fr);
+    gap: 16px;
+}
+
+.operator-acceleration .oa-routes {
+    display: grid;
+    gap: 10px;
+}
+
+.operator-acceleration .oa-route,
+.operator-acceleration .oa-chart {
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid var(--oa-border);
+    border-radius: 10px;
+    background: var(--oa-inset);
+}
+
+.operator-acceleration .oa-route > h5 {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 10px;
+    margin-bottom: 8px;
+    font-size: var(--dl-type-lead);
+}
+
+.operator-acceleration .oa-route > h5 span {
+    color: var(--dl-text-body);
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.operator-acceleration .oa-metric-groups,
+.operator-acceleration .oa-metric-group > dl,
+.operator-acceleration .oa-reuse {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.operator-acceleration .oa-metric-groups {
+    gap: 8px;
+}
+
+.operator-acceleration .oa-metric-group {
+    padding: 7px 9px 8px;
+    border: 1px solid #d6e3f5;
+    border-radius: 6px;
+    background: #eaf1fc;
+}
+
+.operator-acceleration .oa-metric-group--efficiency {
+    border-color: #d6e6dc;
+    background: var(--oa-green-inset);
+}
+
+.operator-acceleration .oa-metric-group > h6 {
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+.operator-acceleration .oa-metric-group > dl {
+    gap: 9px;
+}
+
+.operator-acceleration .oa-metric-group dl > div {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 3px;
+}
+
+.operator-acceleration .oa-metric-group dt {
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.operator-acceleration .oa-metric-group dd {
+    color: var(--dl-text-heading);
+    font-size: var(--dl-type-lead);
+    font-weight: 600;
+    line-height: 1.35;
+    overflow-wrap: break-word;
+}
+
+.operator-acceleration .oa-chart {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 14px;
+}
+
+.operator-acceleration .oa-chart figcaption {
+    text-align: center;
+}
+
+.operator-acceleration .oa-chart-grid {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr) max-content;
+    align-items: center;
+    gap: 0 8px;
+    font-size: 14px;
+    font-variant-numeric: tabular-nums;
+}
+
+.operator-acceleration .oa-chart-grid > strong {
+    color: var(--dl-text-heading);
+}
+
+.operator-acceleration .oa-bar-track {
+    display: flex;
+    align-items: center;
+    height: 30px;
+    border-inline: 1px solid var(--oa-border);
+    background: linear-gradient(to right, transparent calc(50% - .5px), var(--oa-border) calc(50% - .5px) calc(50% + .5px), transparent calc(50% + .5px));
+}
+
+.operator-acceleration .oa-bar-track > span {
+    display: block;
+    height: 12px;
+    border-radius: 0 2px 2px 0;
+    background: #3477eb;
+}
+
+.operator-acceleration .oa-scale {
+    display: flex;
+    justify-content: space-between;
+    grid-column: 2;
+    padding-top: 4px;
+    border-top: 1px solid var(--oa-border);
+    font-size: 12px;
+}
+
+.operator-acceleration .oa-reuse {
+    gap: 12px;
+}
+
+.operator-acceleration .oa-reuse h5 {
+    margin-bottom: 4px;
+    font-size: var(--dl-type-lead);
+}
+
+html body .fd-navigation-wrap #technology .fd-part-key-en .el-tabs__nav {
+    margin-left: 0;
+}
+
+html body .fd-navigation-wrap #technology .fd-part-key-en .el-tabs__item {
+    padding-inline: 12px;
+}
+
+@media (max-width: 960px) {
+    .operator-acceleration .oa-results {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .operator-acceleration .oa-chart {
+        padding: 16px;
+    }
+}
+
+@media (max-width: 640px) {
+    #technology .operator-acceleration {
+        gap: 16px;
+    }
+
+    .operator-acceleration .oa-frame {
+        padding: 12px;
+    }
+
+    .operator-acceleration :is(.oa-workflow, .oa-reuse, .oa-metric-groups) {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .operator-acceleration .oa-workflow {
+        gap: 15px;
+    }
+
+    .operator-acceleration .oa-workflow > li:not(:last-child)::after {
+        top: calc(100% + 3px);
+        left: calc(50% - 4px);
+        transform: rotate(135deg);
+    }
+
+    .operator-acceleration .oa-chart {
+        padding: 10px;
+    }
+}

@@ -1006,6 +1006,244 @@
                   "content":"https://openxlab.oss-cn-shanghai.aliyuncs.com/deeplink/markdown/page18.md"
                 }
               ]
+            },
+            {
+                "id": "page19",
+                "title": "KernelSwift实现DeepSeek-V4核心算子在多元国产芯片上Day 0适配",
+                "date": "2026.04.24",
+                "img-CN": "/deeplink-redesign-preview/images/news/2026/kernelswift-deepseek-v4.jpg",
+                "img-EN": "/deeplink-redesign-preview/images/news/2026/kernelswift-deepseek-v4.jpg",
+                "introduction": "DeepSeek-V4 预览版开源当天，上海人工智能实验室 DeepLink 团队使用 KernelSwift，将核心算子适配到昇腾、沐曦、摩尔线程、海光、平头哥、天数智芯和寒武纪等国产芯片平台。",
+                "content": [
+                    {
+                        "type": "text",
+                        "content": "DeepSeek-V4 预览版开源当天，上海人工智能实验室 DeepLink 团队使用 KernelSwift，将核心算子适配到昇腾、沐曦、摩尔线程、海光、平头哥、天数智芯和寒武纪等国产芯片平台。"
+                    },
+                    {
+                        "type": "html",
+                        "content": "<img src=\"/deeplink-redesign-preview/images/news/2026/kernelswift-deepseek-v4.jpg\" alt=\"\" style=\"display:block;width:100%;max-width:800px;height:auto;margin:0 auto;\">"
+                    },
+                    {
+                        "type": "subtitle",
+                        "content": "核心算子如何迁移"
+                    },
+                    {
+                        "type": "text",
+                        "content": "团队以 Triton 为基础，覆盖超连接、KV 压缩、稀疏注意力及多步预测等计算环节，并通过算子融合和减少数据搬运来优化执行。测试覆盖 21 个核心算子。按原文披露口径，自动生成的算子在国产芯片上的平均正确率超过 75%，经过人工修改后，该项测试的平均正确率达到 100%。"
+                    },
+                    {
+                        "type": "text",
+                        "content": "部分算子实现已在 DLBlas 的 DeepSeek-V4 分支公开，开发者可按目标芯片查看适配代码。"
+                    },
+                    {
+                        "type": "html",
+                        "content": "<a href=\"https://mp.weixin.qq.com/s/x756kzEwwMixlXoBdVvi4g\" target=\"_blank\" rel=\"noopener noreferrer\">阅读原文（微信公众号）</a>"
+                    }
+                ]
+            },
+            {
+                "id": "page20",
+                "title": "从芯片到应用，上海AI实验室联合多方共建AI全环节软硬件验证平台",
+                "date": "2026.05.15",
+                "img-CN": "/deeplink-redesign-preview/images/news/2026/ai-validation-platform.jpg",
+                "img-EN": "/deeplink-redesign-preview/images/news/2026/ai-validation-platform.jpg",
+                "introduction": "上海人工智能实验室联合科研机构、运营商和大模型企业发起 AI 全环节软硬件验证合作计划。实验室于 5 月 14 日召开首次推进交流会，并牵头成立验证平台工作组。",
+                "content": [
+                    {
+                        "type": "text",
+                        "content": "上海人工智能实验室联合科研机构、运营商和大模型企业发起 AI 全环节软硬件验证合作计划。实验室于 5 月 14 日召开首次推进交流会，并牵头成立验证平台工作组。"
+                    },
+                    {
+                        "type": "html",
+                        "content": "<img src=\"/deeplink-redesign-preview/images/news/2026/ai-validation-platform.jpg\" alt=\"\" style=\"display:block;width:100%;max-width:800px;height:auto;margin:0 auto;\">"
+                    },
+                    {
+                        "type": "subtitle",
+                        "content": "用真实应用检验软硬件组合"
+                    },
+                    {
+                        "type": "text",
+                        "content": "平台计划把芯片、中间层、框架、模型和应用纳入同一验证链路，在语言、多模态、语音、科学计算等场景下提供可复现、可比较的测试。通过统一验证口径，团队希望帮助智算中心和应用方对比软硬件组合，并定位兼容及性能问题。"
+                    },
+                    {
+                        "type": "text",
+                        "content": "共建团队还计划搭建开放社区，汇集测试数据、适配问题与调优经验，持续补充验证场景和工具。"
+                    },
+                    {
+                        "type": "html",
+                        "content": "<a href=\"https://mp.weixin.qq.com/s/i9pe9syv3yzFDZyIs9ft3g\" target=\"_blank\" rel=\"noopener noreferrer\">阅读原文（微信公众号）</a>"
+                    }
+                ]
+            },
+            {
+                "id": "page21",
+                "title": "解放评测生产力！DeepLink 开源AI全环节软硬件验证技能库",
+                "date": "2026.06.18",
+                "img-CN": "/deeplink-redesign-preview/images/news/2026/deepeval-skills.jpg",
+                "img-EN": "/deeplink-redesign-preview/images/news/2026/deepeval-skills.jpg",
+                "introduction": "上海人工智能实验室 DeepLink 团队开源 DeepEval-Skills，将分散的软硬件评测步骤整理为可复用技能，现已通过 GitHub 和 AtomGit 提供。",
+                "content": [
+                    {
+                        "type": "text",
+                        "content": "上海人工智能实验室 DeepLink 团队开源 DeepEval-Skills，将分散的软硬件评测步骤整理为可复用技能，现已通过 GitHub 和 AtomGit 提供。"
+                    },
+                    {
+                        "type": "html",
+                        "content": "<img src=\"/deeplink-redesign-preview/images/news/2026/deepeval-skills.jpg\" alt=\"\" style=\"display:block;width:100%;max-width:800px;height:auto;margin:0 auto;\">"
+                    },
+                    {
+                        "type": "subtitle",
+                        "content": "把评测步骤封装成技能"
+                    },
+                    {
+                        "type": "text",
+                        "content": "技能库覆盖大模型训练、微调、推理、算子性能和多模态等任务，将镜像、执行命令、指标和资源配置放在同一份评测定义中，使开发者可以复用已有流程。"
+                    },
+                    {
+                        "type": "text",
+                        "content": "原文同时介绍了规划、调度、执行和报告等环节的多智能体协作方案。完整 DeepEval 框架及云端评测入口在发文时仍属后续计划。"
+                    },
+                    {
+                        "type": "html",
+                        "content": "<a href=\"https://mp.weixin.qq.com/s/j2QXMztR5TyJBtN1onzsrg\" target=\"_blank\" rel=\"noopener noreferrer\">阅读原文（微信公众号）</a>"
+                    }
+                ]
+            },
+            {
+                "id": "page22",
+                "title": "DeepLink多元算力混合推理方案升级并开源，携手行业加速打造Token经济新形态",
+                "date": "2026.06.06",
+                "img-CN": "/deeplink-redesign-preview/images/news/2026/hybrid-inference-open-source.jpg",
+                "img-EN": "/deeplink-redesign-preview/images/news/2026/hybrid-inference-open-source.jpg",
+                "introduction": "上海人工智能实验室升级并开源 DeepLink 多元算力混合推理方案。在已有国产芯片混推能力的基础上，方案进一步纳入 NVIDIA 等芯片，并提供标准化推理镜像。",
+                "content": [
+                    {
+                        "type": "text",
+                        "content": "上海人工智能实验室升级并开源 DeepLink 多元算力混合推理方案。在已有国产芯片混推能力的基础上，方案进一步纳入 NVIDIA 等芯片，并提供标准化推理镜像。"
+                    },
+                    {
+                        "type": "html",
+                        "content": "<img src=\"/deeplink-redesign-preview/images/news/2026/hybrid-inference-open-source.jpg\" alt=\"\" style=\"display:block;width:100%;max-width:800px;height:auto;margin:0 auto;\">"
+                    },
+                    {
+                        "type": "subtitle",
+                        "content": "从集群间调度到跨芯片分离推理"
+                    },
+                    {
+                        "type": "text",
+                        "content": "方案覆盖三种部署方式：统一调度多个异构推理集群、在不同国产芯片间拆分预填充与解码，以及在国产和海外芯片之间分配这两个阶段。"
+                    },
+                    {
+                        "type": "text",
+                        "content": "同步开源的 DLRouter 可结合硬件特性、推理阶段和 KV 缓存状态路由请求，减少缓存重建与重复计算。团队还提出与开源项目 Mooncake 协作，探索跨地域推理。"
+                    },
+                    {
+                        "type": "html",
+                        "content": "<a href=\"https://mp.weixin.qq.com/s/_tEbcQE5BvL00GliJXTHGg\" target=\"_blank\" rel=\"noopener noreferrer\">阅读原文（微信公众号）</a>"
+                    }
+                ]
+            },
+            {
+                "id": "page23",
+                "title": "为超节点建“立体路”，上海AI实验室发布面向科学智能新算力架构DeepLink Fabric | WAIC 2026",
+                "date": "2026.07.23",
+                "img-CN": "/deeplink-redesign-preview/images/news/2026/deeplink-fabric.jpg",
+                "img-EN": "/deeplink-redesign-preview/images/news/2026/deeplink-fabric.jpg",
+                "introduction": "7 月 19 日，上海人工智能实验室在 WAIC 2026 浦江生态论坛上与芯片、算力和网络合作伙伴发布 DeepLink Fabric。这是一套面向科学智能场景的超智融合算力互联架构。",
+                "content": [
+                    {
+                        "type": "text",
+                        "content": "7 月 19 日，上海人工智能实验室在 WAIC 2026 浦江生态论坛上与芯片、算力和网络合作伙伴发布 DeepLink Fabric。这是一套面向科学智能场景的超智融合算力互联架构。"
+                    },
+                    {
+                        "type": "html",
+                        "content": "<img src=\"/deeplink-redesign-preview/images/news/2026/deeplink-fabric.jpg\" alt=\"\" style=\"display:block;width:100%;max-width:800px;height:auto;margin:0 auto;\">"
+                    },
+                    {
+                        "type": "subtitle",
+                        "content": "让互联拓扑随任务调整"
+                    },
+                    {
+                        "type": "text",
+                        "content": "架构允许系统按负载配置互联拓扑，分别应对训练吞吐、推理时延和科学计算邻域通信的不同要求，并把链路中各环节的时延纳入分析，帮助定位通信开销。"
+                    },
+                    {
+                        "type": "text",
+                        "content": "实验室计划在这套架构基础上继续升级 DeepLink 超智融合算力平台，并与合作伙伴推进拓扑描述、跨域资源调度、互联性能验证和异构算力接入等公共标准。"
+                    },
+                    {
+                        "type": "html",
+                        "content": "<a href=\"https://mp.weixin.qq.com/s/9hHe68ViGmiriYZYuVmy-w\" target=\"_blank\" rel=\"noopener noreferrer\">阅读原文（微信公众号）</a>"
+                    }
+                ]
+            },
+            {
+                "id": "page24",
+                "title": "深度共联跨域混合训推获2026“算力中国·年度重大突破成果”",
+                "date": "2026.09.16",
+                "img-CN": "/deeplink-redesign-preview/images/news/2026/computing-breakthrough-award.jpg",
+                "img-EN": "/deeplink-redesign-preview/images/news/2026/computing-breakthrough-award.jpg",
+                "introduction": "9 月 12 日，2026 中国算力大会在河北廊坊举行。上海人工智能实验室与湖南大学联合申报的跨域异构算力混训混推调度实践，入选「算力中国·年度重大突破成果」。",
+                "content": [
+                    {
+                        "type": "text",
+                        "content": "9 月 12 日，2026 中国算力大会在河北廊坊举行。上海人工智能实验室与湖南大学联合申报的跨域异构算力混训混推调度实践，入选「算力中国·年度重大突破成果」。"
+                    },
+                    {
+                        "type": "html",
+                        "content": "<img src=\"/deeplink-redesign-preview/images/news/2026/computing-breakthrough-award.jpg\" alt=\"\" style=\"display:block;width:100%;max-width:800px;height:auto;margin:0 auto;\">"
+                    },
+                    {
+                        "type": "subtitle",
+                        "content": "在异构算力平台上统一调度训练和推理"
+                    },
+                    {
+                        "type": "text",
+                        "content": "联合方案将 DeepLink 跨域训推能力与湖南大学曦算调度平台结合，支持在不同地域、厂商和架构的算力资源上部署训练与推理任务。原文列出的应用包括湖南省算力调度平台、马栏山 V 谷多云融合算力调度平台和国家超算互联网。"
+                    },
+                    {
+                        "type": "text",
+                        "content": "这是 DeepLink 继 2023 年的软硬件标准适配成果、2025 年的超大规模跨域混训方案之后，第三次获该系列奖项。"
+                    },
+                    {
+                        "type": "html",
+                        "content": "<a href=\"https://mp.weixin.qq.com/s/Tg3m53Mt0dYB-Qj_0NCZVQ\" target=\"_blank\" rel=\"noopener noreferrer\">阅读原文（微信公众号）</a>"
+                    }
+                ]
+            },
+            {
+                "id": "page25",
+                "title": "KernelSwift 解锁量子化学领域算子，上海AI实验室 × 图灵量子共筑计算软件生态",
+                "date": "2026.11.03",
+                "img-CN": "/deeplink-redesign-preview/images/news/2026/kernelswift-quantum-chemistry.jpg",
+                "img-EN": "/deeplink-redesign-preview/images/news/2026/kernelswift-quantum-chemistry.jpg",
+                "introduction": "上海人工智能实验室与图灵量子合作，将六类量子化学算子上线 KernelSwift 算子广场。双方以 DeepQuantum 和 KernelSwift 为工具，围绕六原子氢链（H₆）的变分量子本征求解任务完成算子开发、优化验证和集成。",
+                "content": [
+                    {
+                        "type": "text",
+                        "content": "上海人工智能实验室与图灵量子合作，将六类量子化学算子上线 KernelSwift 算子广场。双方以 DeepQuantum 和 KernelSwift 为工具，围绕六原子氢链（H₆）的变分量子本征求解任务完成算子开发、优化验证和集成。"
+                    },
+                    {
+                        "type": "html",
+                        "content": "<img src=\"/deeplink-redesign-preview/images/news/2026/kernelswift-quantum-chemistry.jpg\" alt=\"\" style=\"display:block;width:100%;max-width:800px;height:auto;margin:0 auto;\">"
+                    },
+                    {
+                        "type": "subtitle",
+                        "content": "从初态制备到梯度计算"
+                    },
+                    {
+                        "type": "text",
+                        "content": "上线算子包括 Hartree–Fock 初态制备、单激发、双激发、能量期望、梯度计算和粒子数期望，覆盖初态构建、变分线路、能量评估、参数优化和物理约束检验。"
+                    },
+                    {
+                        "type": "text",
+                        "content": "在原文所述的国产 GPU 环境和 H₆ 测试中，能量期望、梯度计算和 Hartree–Fock 初态制备算子的加速比分别为 45.15 倍、18.27 倍和 5.92 倍。"
+                    },
+                    {
+                        "type": "html",
+                        "content": "<a href=\"https://mp.weixin.qq.com/s/_nQrgBdjH8hR0l5VCcHeig\" target=\"_blank\" rel=\"noopener noreferrer\">阅读原文（微信公众号）</a>"
+                    }
+                ]
             }
         ],
         "EN": [
@@ -2010,6 +2248,244 @@
                       "content": "https://openxlab.oss-cn-shanghai.aliyuncs.com/deeplink/markdown/page18_en.md"
                   }
               ]
+            },
+            {
+                "id": "page19",
+                "title": "KernelSwift delivers Day 0 support for DeepSeek-V4 core operators on multiple Chinese AI chips",
+                "date": "2026.04.24",
+                "img-CN": "/deeplink-redesign-preview/images/news/2026/kernelswift-deepseek-v4.jpg",
+                "img-EN": "/deeplink-redesign-preview/images/news/2026/kernelswift-deepseek-v4.jpg",
+                "introduction": "On the day the DeepSeek-V4 preview was open sourced, Shanghai AI Lab’s DeepLink team used KernelSwift to adapt core operators for several Chinese chip platforms, including Ascend, MetaX, Moore Threads, Hygon, T-Head, Iluvatar CoreX and Cambricon.",
+                "content": [
+                    {
+                        "type": "text",
+                        "content": "On the day the DeepSeek-V4 preview was open sourced, Shanghai AI Lab’s DeepLink team used KernelSwift to adapt core operators for several Chinese chip platforms, including Ascend, MetaX, Moore Threads, Hygon, T-Head, Iluvatar CoreX and Cambricon."
+                    },
+                    {
+                        "type": "html",
+                        "content": "<img src=\"/deeplink-redesign-preview/images/news/2026/kernelswift-deepseek-v4.jpg\" alt=\"\" style=\"display:block;width:100%;max-width:800px;height:auto;margin:0 auto;\">"
+                    },
+                    {
+                        "type": "subtitle",
+                        "content": "How the core operators were ported"
+                    },
+                    {
+                        "type": "text",
+                        "content": "The team used Triton to optimize work on hyper-connections, KV compression, sparse attention and multi-token prediction. Tests covered 21 core operators. The announcement reports average correctness above 75% for automatically generated operators on Chinese chips and 100% after manual refinement in that test."
+                    },
+                    {
+                        "type": "text",
+                        "content": "Operator implementations are available in the DeepSeek-V4 branch of DLBlas."
+                    },
+                    {
+                        "type": "html",
+                        "content": "<a href=\"https://mp.weixin.qq.com/s/x756kzEwwMixlXoBdVvi4g\" target=\"_blank\" rel=\"noopener noreferrer\">Read the original article (WeChat, in Chinese)</a>"
+                    }
+                ]
+            },
+            {
+                "id": "page20",
+                "title": "From chips to applications: Shanghai AI Lab and partners build an AI hardware and software validation platform",
+                "date": "2026.05.15",
+                "img-CN": "/deeplink-redesign-preview/images/news/2026/ai-validation-platform.jpg",
+                "img-EN": "/deeplink-redesign-preview/images/news/2026/ai-validation-platform.jpg",
+                "introduction": "Shanghai AI Lab launched a joint hardware and software validation initiative with research institutions, telecom operators and model developers. On May 14 it convened the first progress meeting and formed a platform working group.",
+                "content": [
+                    {
+                        "type": "text",
+                        "content": "Shanghai AI Lab launched a joint hardware and software validation initiative with research institutions, telecom operators and model developers. On May 14 it convened the first progress meeting and formed a platform working group."
+                    },
+                    {
+                        "type": "html",
+                        "content": "<img src=\"/deeplink-redesign-preview/images/news/2026/ai-validation-platform.jpg\" alt=\"\" style=\"display:block;width:100%;max-width:800px;height:auto;margin:0 auto;\">"
+                    },
+                    {
+                        "type": "subtitle",
+                        "content": "Validating configurations against real workloads"
+                    },
+                    {
+                        "type": "text",
+                        "content": "The planned platform spans chips, middleware, frameworks, models and applications. It aims to make tests repeatable and comparable across language, multimodal, speech and scientific computing workloads, helping teams choose configurations and diagnose compatibility or performance issues."
+                    },
+                    {
+                        "type": "text",
+                        "content": "The partners also plan to build an open community for sharing measurements, adaptation issues and tuning experience."
+                    },
+                    {
+                        "type": "html",
+                        "content": "<a href=\"https://mp.weixin.qq.com/s/i9pe9syv3yzFDZyIs9ft3g\" target=\"_blank\" rel=\"noopener noreferrer\">Read the original article (WeChat, in Chinese)</a>"
+                    }
+                ]
+            },
+            {
+                "id": "page21",
+                "title": "DeepLink open sources DeepEval-Skills for AI hardware and software benchmarking",
+                "date": "2026.06.18",
+                "img-CN": "/deeplink-redesign-preview/images/news/2026/deepeval-skills.jpg",
+                "img-EN": "/deeplink-redesign-preview/images/news/2026/deepeval-skills.jpg",
+                "introduction": "Shanghai AI Lab’s DeepLink team open sourced DeepEval-Skills on GitHub and AtomGit, packaging common hardware and software benchmark procedures into reusable skills.",
+                "content": [
+                    {
+                        "type": "text",
+                        "content": "Shanghai AI Lab’s DeepLink team open sourced DeepEval-Skills on GitHub and AtomGit, packaging common hardware and software benchmark procedures into reusable skills."
+                    },
+                    {
+                        "type": "html",
+                        "content": "<img src=\"/deeplink-redesign-preview/images/news/2026/deepeval-skills.jpg\" alt=\"\" style=\"display:block;width:100%;max-width:800px;height:auto;margin:0 auto;\">"
+                    },
+                    {
+                        "type": "subtitle",
+                        "content": "Reusable benchmark definitions"
+                    },
+                    {
+                        "type": "text",
+                        "content": "The library covers tasks including model training, fine-tuning, inference, operator performance and multimodal workloads. Its definitions bundle container images, commands, metrics and resource settings so developers can reuse benchmark procedures."
+                    },
+                    {
+                        "type": "text",
+                        "content": "The announcement also describes a multi-agent workflow for planning, scheduling, execution and reporting. The full DeepEval framework and cloud benchmarking were future releases at the time of publication."
+                    },
+                    {
+                        "type": "html",
+                        "content": "<a href=\"https://mp.weixin.qq.com/s/j2QXMztR5TyJBtN1onzsrg\" target=\"_blank\" rel=\"noopener noreferrer\">Read the original article (WeChat, in Chinese)</a>"
+                    }
+                ]
+            },
+            {
+                "id": "page22",
+                "title": "DeepLink upgrades and open sources hybrid inference across diverse hardware",
+                "date": "2026.06.06",
+                "img-CN": "/deeplink-redesign-preview/images/news/2026/hybrid-inference-open-source.jpg",
+                "img-EN": "/deeplink-redesign-preview/images/news/2026/hybrid-inference-open-source.jpg",
+                "introduction": "Shanghai AI Lab upgraded and open sourced DeepLink’s hybrid inference solution. The update extends support beyond Chinese chips to hardware including NVIDIA accelerators and provides standardized inference images.",
+                "content": [
+                    {
+                        "type": "text",
+                        "content": "Shanghai AI Lab upgraded and open sourced DeepLink’s hybrid inference solution. The update extends support beyond Chinese chips to hardware including NVIDIA accelerators and provides standardized inference images."
+                    },
+                    {
+                        "type": "html",
+                        "content": "<img src=\"/deeplink-redesign-preview/images/news/2026/hybrid-inference-open-source.jpg\" alt=\"\" style=\"display:block;width:100%;max-width:800px;height:auto;margin:0 auto;\">"
+                    },
+                    {
+                        "type": "subtitle",
+                        "content": "Scheduling between clusters and splitting inference stages"
+                    },
+                    {
+                        "type": "text",
+                        "content": "The solution supports three deployment modes: routing between heterogeneous clusters, splitting prefill and decode across Chinese chips, and assigning those stages to a mix of Chinese and overseas chips."
+                    },
+                    {
+                        "type": "text",
+                        "content": "The open source DLRouter uses hardware characteristics, inference stages and KV cache state to route requests and reduce redundant computation. The team also outlined plans to work with Mooncake and explore cross-region inference."
+                    },
+                    {
+                        "type": "html",
+                        "content": "<a href=\"https://mp.weixin.qq.com/s/_tEbcQE5BvL00GliJXTHGg\" target=\"_blank\" rel=\"noopener noreferrer\">Read the original article (WeChat, in Chinese)</a>"
+                    }
+                ]
+            },
+            {
+                "id": "page23",
+                "title": "WAIC 2026: Shanghai AI Lab unveils DeepLink Fabric for scientific AI",
+                "date": "2026.07.23",
+                "img-CN": "/deeplink-redesign-preview/images/news/2026/deeplink-fabric.jpg",
+                "img-EN": "/deeplink-redesign-preview/images/news/2026/deeplink-fabric.jpg",
+                "introduction": "On July 19 at the WAIC 2026 Pujiang Ecosystem Forum, Shanghai AI Lab and partners from the chip, computing and networking industries unveiled DeepLink Fabric, an interconnect architecture for scientific AI.",
+                "content": [
+                    {
+                        "type": "text",
+                        "content": "On July 19 at the WAIC 2026 Pujiang Ecosystem Forum, Shanghai AI Lab and partners from the chip, computing and networking industries unveiled DeepLink Fabric, an interconnect architecture for scientific AI."
+                    },
+                    {
+                        "type": "html",
+                        "content": "<img src=\"/deeplink-redesign-preview/images/news/2026/deeplink-fabric.jpg\" alt=\"\" style=\"display:block;width:100%;max-width:800px;height:auto;margin:0 auto;\">"
+                    },
+                    {
+                        "type": "subtitle",
+                        "content": "An interconnect that can adapt to the workload"
+                    },
+                    {
+                        "type": "text",
+                        "content": "A programmable topology lets the system configure the network for workloads with different needs, such as high-throughput training, low-latency inference and neighborhood communication in scientific computing. Measuring latency along the full path helps identify where communication costs arise."
+                    },
+                    {
+                        "type": "text",
+                        "content": "Shanghai AI Lab plans to build on the architecture in its converged computing platform and work with partners on shared standards for topology descriptions, cross-region scheduling, interconnect validation and hardware integration."
+                    },
+                    {
+                        "type": "html",
+                        "content": "<a href=\"https://mp.weixin.qq.com/s/9hHe68ViGmiriYZYuVmy-w\" target=\"_blank\" rel=\"noopener noreferrer\">Read the original article (WeChat, in Chinese)</a>"
+                    }
+                ]
+            },
+            {
+                "id": "page24",
+                "title": "DeepLink’s cross-region hybrid training and inference wins a 2026 Computing China breakthrough award",
+                "date": "2026.09.16",
+                "img-CN": "/deeplink-redesign-preview/images/news/2026/computing-breakthrough-award.jpg",
+                "img-EN": "/deeplink-redesign-preview/images/news/2026/computing-breakthrough-award.jpg",
+                "introduction": "At the 2026 China Computing Power Conference in Langfang on September 12, a joint project from Shanghai AI Lab and Hunan University won a Computing China annual breakthrough award for cross-region scheduling of heterogeneous training and inference.",
+                "content": [
+                    {
+                        "type": "text",
+                        "content": "At the 2026 China Computing Power Conference in Langfang on September 12, a joint project from Shanghai AI Lab and Hunan University won a Computing China annual breakthrough award for cross-region scheduling of heterogeneous training and inference."
+                    },
+                    {
+                        "type": "html",
+                        "content": "<img src=\"/deeplink-redesign-preview/images/news/2026/computing-breakthrough-award.jpg\" alt=\"\" style=\"display:block;width:100%;max-width:800px;height:auto;margin:0 auto;\">"
+                    },
+                    {
+                        "type": "subtitle",
+                        "content": "Coordinating training and inference across platforms"
+                    },
+                    {
+                        "type": "text",
+                        "content": "The project combines DeepLink’s cross-region training and inference capabilities with Hunan University’s Xisuan scheduler. The announcement cites applications in Hunan’s computing scheduler, Malanshan V Valley’s multicloud computing platform and China’s national supercomputing internet."
+                    },
+                    {
+                        "type": "text",
+                        "content": "It was DeepLink’s third recognition in the series, following awards in 2023 for standardized hardware and software adaptation and in 2025 for large-scale cross-region training."
+                    },
+                    {
+                        "type": "html",
+                        "content": "<a href=\"https://mp.weixin.qq.com/s/Tg3m53Mt0dYB-Qj_0NCZVQ\" target=\"_blank\" rel=\"noopener noreferrer\">Read the original article (WeChat, in Chinese)</a>"
+                    }
+                ]
+            },
+            {
+                "id": "page25",
+                "title": "Shanghai AI Lab and TuringQ add quantum chemistry operators to KernelSwift",
+                "date": "2026.11.03",
+                "img-CN": "/deeplink-redesign-preview/images/news/2026/kernelswift-quantum-chemistry.jpg",
+                "img-EN": "/deeplink-redesign-preview/images/news/2026/kernelswift-quantum-chemistry.jpg",
+                "introduction": "Shanghai AI Lab and TuringQ added six classes of quantum chemistry operators to the KernelSwift operator catalog. Using DeepQuantum and KernelSwift, the teams developed, optimized, tested and integrated operators for a variational quantum eigensolver task on a six-atom hydrogen chain (H₆).",
+                "content": [
+                    {
+                        "type": "text",
+                        "content": "Shanghai AI Lab and TuringQ added six classes of quantum chemistry operators to the KernelSwift operator catalog. Using DeepQuantum and KernelSwift, the teams developed, optimized, tested and integrated operators for a variational quantum eigensolver task on a six-atom hydrogen chain (H₆)."
+                    },
+                    {
+                        "type": "html",
+                        "content": "<img src=\"/deeplink-redesign-preview/images/news/2026/kernelswift-quantum-chemistry.jpg\" alt=\"\" style=\"display:block;width:100%;max-width:800px;height:auto;margin:0 auto;\">"
+                    },
+                    {
+                        "type": "subtitle",
+                        "content": "From initial-state preparation to gradient computation"
+                    },
+                    {
+                        "type": "text",
+                        "content": "The six classes cover Hartree–Fock state preparation, single and double excitations, energy expectation, gradient computation and particle-number expectation."
+                    },
+                    {
+                        "type": "text",
+                        "content": "In the reported H₆ tests on Chinese GPUs, the energy expectation, gradient and Hartree–Fock state preparation operators achieved speedups of 45.15×, 18.27× and 5.92× respectively."
+                    },
+                    {
+                        "type": "html",
+                        "content": "<a href=\"https://mp.weixin.qq.com/s/_nQrgBdjH8hR0l5VCcHeig\" target=\"_blank\" rel=\"noopener noreferrer\">Read the original article (WeChat, in Chinese)</a>"
+                    }
+                ]
             }
         ]
     }
