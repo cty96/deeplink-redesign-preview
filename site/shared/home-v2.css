@@ -18,7 +18,7 @@ html body .home-v2 #products { padding:96px 0;width:min(1200px,calc(100% - 80px)
 html body .home-v2 #products>h2 { margin:0 0 40px; }
 .product-v2-grid { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px; }
 .product-v2-card { min-width:0;min-height:258.744px;box-sizing:border-box;display:flex;align-items:center;gap:43px;padding:20px;border-radius:16px;background:#f6f7f9; }
-.product-v2-art { display:block;flex:0 0 200px;width:200px;height:200px;border-radius:20px;position:relative;overflow:hidden;background:linear-gradient(180deg,#fff 10%,#3373ff 29.908%,#000 107.71%);isolation:isolate; }
+.product-v2-art { display:block;flex:0 0 200px;width:200px;height:200px;border-radius:20px;position:relative;overflow:hidden;background:#e8f0fc;isolation:isolate; }
 .product-v2-copy { width:266px;flex:0 1 266px;min-width:0;display:flex;flex-direction:column;gap:60px;align-items:flex-start; }
 html body .home-v2 .product-v2-copy h3 { font-size:24px;line-height:28px;color:#000;margin:0 0 22px;font-weight:600; }
 html body .home-v2 .product-v2-copy p { font-size:14px;line-height:22px;color:#000;margin:0; }
@@ -177,7 +177,7 @@ html body #main .home-v2 #framework .fusion-surface { font-size:16px;line-height
 }
 
 /* Updated product artwork: original Figma image over its new blue gradient layer. */
-.product-v2-art>img { border-radius:inherit;display:block;width:100%;height:100%;object-fit:cover;mix-blend-mode:plus-lighter; }
+.product-v2-art>img { border-radius:inherit;display:block;width:100%;height:100%;object-fit:cover;mix-blend-mode:normal; }
 html body #main .home-v2 #products>h2 { margin-bottom:40px!important;font-weight:700!important; }
 html body #main .home-v2 .product-v2-copy h3 { font-weight:700; }
 html body #main .home-v2 .product-v2-card:nth-child(-n+2) .product-v2-copy p { line-height:17px; }
@@ -229,3 +229,17 @@ html body #main .home-v2 .core-v2-item .core-v2-description { margin:24px 0 0;co
  html body #main .home-v2 .core-v2-item.is-expanded::before { inset:-40px 12px -56px;pointer-events:none; }
  html body #main .home-v2 .core-v2-item.is-expanded .core-v2-copy { position:absolute;top:-16px;left:36px;right:36px; }
 }
+
+html body #main .home-v2 .honors-heading{margin-top:96px;margin-bottom:40px;} html body #main .home-v2 #academic .awards-carousel{margin-top:0;}
+
+html body #main .home-v2 #framework .architecture-validation p,html body #main .home-v2 #framework .architecture-validation p span{font-family:inherit!important;font-weight:600!important;}
+
+html body #main .home-v2 #framework .architecture-validation p span{font-size:18px!important;font-weight:600!important;} @media(max-width:768px){html body #main .home-v2 #framework .architecture-validation p span{font-size:16px!important;}}
+
+html body #main .home-v2 #academic .honors-heading{text-align:center;}
+
+/* Dec 1: reconcile homepage typography and section rhythm with shared roles. */
+html body #main .home-v2 #products>h2{font-weight:600!important}
+html body #main .home-v2 :is(.core-v2-item,.product-v2-copy) h3{font-weight:600!important}
+html body #main .home-v2 #academic .honors-heading{margin-top:var(--dl-space-section)!important;margin-bottom:var(--dl-space-heading)!important;text-align:center}
+html body #main .home-v2 #academic .awards-carousel{margin-top:0!important;padding-top:0}

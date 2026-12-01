@@ -21,3 +21,7 @@
  .kernelswift #ecosystem .ks-ecosystem-logo{height:68px;padding:14px 8px}
  .kernelswift #ecosystem .is-overflowing .ks-ecosystem-logos{padding-right:8px}
 }
+
+.kernelswift #ecosystem .ks-ecosystem-group:nth-child(2) .ks-ecosystem-track{animation-direction:reverse}
+.ks-model-more{font-size:28px;font-weight:600;text-align:center;justify-content:center}
+.pd-cache small{display:block;margin-top:12px}

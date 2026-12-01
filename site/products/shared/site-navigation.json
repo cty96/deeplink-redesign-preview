@@ -134,7 +134,7 @@
           "CN": "合作案例",
           "EN": "Cases"
         },
-        "path": "/deeplink-redesign-preview/home#case",
+        "path": "/deeplink-redesign-preview/products/solutions.html#customers",
         "type": "self"
       }
     ]
@@ -142,8 +142,8 @@
   {
     "key": "partner",
     "name": {
-      "CN": "生态合作",
-      "EN": "Ecosystem"
+      "CN": "生态&社区",
+      "EN": "Ecosystem & Community"
     },
     "path": "/deeplink-redesign-preview/partner",
     "isNew": false,
@@ -158,15 +158,6 @@
         "type": "self"
       },
       {
-        "key": "partner1",
-        "name": {
-          "CN": "工作组",
-          "EN": "Working Group"
-        },
-        "path": "/deeplink-redesign-preview/deepeval",
-        "type": "self"
-      },
-      {
         "key": "partner2",
         "name": {
           "CN": "超节点白皮书",
@@ -174,6 +165,15 @@
         },
         "path": "https://deeplink-org.github.io/superpod-whitepaper/",
         "type": "external"
+      },
+      {
+        "key": "infra",
+        "name": {
+          "CN": "深联 Infra 社区",
+          "EN": "DeepLink Infra Community"
+        },
+        "path": "https://icidg.gccorg.com/Infra.html",
+        "type": "blank"
       }
     ]
   }

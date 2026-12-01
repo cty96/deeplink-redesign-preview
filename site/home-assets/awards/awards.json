@@ -45,15 +45,6 @@
     "height": 1800
   },
   {
-    "id": "youth-2025",
-    "title": "2025 年度上海市科技系统五四青年典型集体",
-    "description": "「深度共联」（DeepLink）青年团队",
-    "image": "/deeplink-redesign-preview/home-assets/awards/youth-2025.webp",
-    "original": "/deeplink-redesign-preview/home-assets/awards/youth-2025.pdf",
-    "width": 1800,
-    "height": 1273
-  },
-  {
     "id": "computing-2026",
     "title": "2026 算力中国·年度重大突破成果",
     "description": "「深度共联跨域异构算力混训混推调度」联合应用实践",
@@ -70,5 +61,13 @@
     "original": "/deeplink-redesign-preview/home-assets/awards/gmvps-2026.pdf",
     "width": 1273,
     "height": 1800
+  },
+  {
+    "id": "sail-2024",
+    "title": "2024 WAIC SAIL 奖",
+    "description": "DeepLink 人工智能开放计算体系",
+    "image": "/deeplink-redesign-preview/home-assets/awards/sail-2024.jpg",
+    "width": 1280,
+    "height": 853
   }
 ]

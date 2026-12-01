@@ -97,3 +97,156 @@ html body.prd-strict.solutions #ecosystem .geo-stage {
  html body.prd-strict.solutions .solution-ecosystem-v2 { padding-top:96px; }
  html body.prd-strict.solutions .solution-ecosystem-v2 .section-head { margin-bottom:48px!important; }
 }
+
+/* November 30 case presentation swap and two-row ecosystem marquee. */
+.home-v2 .cooperation-container deeplink-case-deck{display:block;}
+.home-v2 .cooperation-container .case-viewport{display:none;}
+.case-style-flat .v2-case-viewport{height:460px;}
+.case-style-flat .v2-case-card{width:calc((100% - 48px)/3);top:20px;min-height:400px;transform:translateX(calc(-50% + var(--case-flat-offset) * (100% + 24px)));opacity:1;}
+.case-style-flat .v2-case-dots{display:none;}
+.case-style-flat .v2-case-card[aria-hidden=true]{visibility:visible;}
+.solution-logo-marquee{display:grid;gap:20px;overflow:hidden;}
+.solution-logo-row{overflow:hidden;}
+.solution-logo-track{display:flex;width:max-content;animation:solution-logo-scroll 60s linear infinite;}
+.solution-logo-row:nth-child(2) .solution-logo-track{animation-direction:reverse;}
+.solution-logo-group{display:flex;gap:20px;padding-right:20px;}
+.solution-logo-group figure{width:158px;height:80px;flex:none;display:grid;place-items:center;margin:0;border:1px solid #e3ecf8;border-radius:8px;}
+.solution-logo-group img{width:124px;height:42px;object-fit:contain;}
+.solution-logo-row:hover .solution-logo-track,.solution-logo-row:focus-within .solution-logo-track{animation-play-state:paused;}
+@keyframes solution-logo-scroll{to{transform:translateX(-50%)}}
+@media(max-width:768px){.case-style-flat .v2-case-card{width:calc(100% - 24px);} .case-style-flat .v2-case-viewport{height:500px;}}
+@media(prefers-reduced-motion:reduce){.solution-logo-track{animation:none;} .solution-logo-row{overflow-x:auto;}}
+
+.home-v2 deeplink-case-deck{display:block;min-height:650px;overflow:hidden;} .home-v2 .v2-case-viewport{height:590px;} .home-v2 .v2-case-card p{font-size:16px;line-height:28px;margin:0 0 12px;}
+
+@media(max-width:768px){.case-style-flat .v2-case-card{transform:translateX(calc(-50% + var(--case-flat-offset) * (100% + 24px)))!important;} .home-v2 deeplink-case-deck{min-height:620px;}}
+
+/* Case layout corrections: separate deck and flat geometries, and fit controls below content. */
+html body #main deeplink-case-deck{display:block;position:relative;min-height:0;overflow:hidden;padding:0 0 8px;}
+html body #main deeplink-case-deck .v2-case-viewport{position:relative;margin:0;overflow:hidden;box-sizing:border-box;}
+html body #main deeplink-case-deck .v2-case-card{box-sizing:border-box;max-width:none;}
+html body #main .home-v2 deeplink-case-deck .v2-case-card{width:420px;min-height:378px;top:176px;padding:24px 28px;}
+html body #main deeplink-case-deck.case-style-flat .v2-case-card{width:calc((100% - 96px)/3);min-height:400px;top:20px;padding:24px;transform:translateX(calc(-50% + var(--case-flat-offset) * (100% + 48px)));opacity:1;}
+html body #main deeplink-case-deck .v2-case-card h3{height:78px;margin:0 0 28px;}
+html body #main deeplink-case-deck .v2-case-card h3 img{width:184px;max-width:100%;height:78px;object-fit:contain;object-position:left center;}
+html body #main deeplink-case-deck .v2-case-card p{font-size:16px;line-height:28px;font-weight:400;margin:0 0 12px;color:#61738e;white-space:normal;overflow-wrap:anywhere;}
+html body #main deeplink-case-deck .v2-case-card p:last-child{margin-bottom:0;}
+html body #main deeplink-case-deck .v2-case-controls{position:relative;margin:20px 0 0;display:flex;justify-content:center;align-items:center;}
+@media(max-width:768px){
+ html body #main .home-v2 deeplink-case-deck .v2-case-card{width:min(310px,calc(100vw - 64px));top:60px;padding:24px;}
+ html body #main deeplink-case-deck.case-style-flat .v2-case-card{width:calc(100% - 40px);min-height:360px;top:20px;transform:translateX(calc(-50% + var(--case-flat-offset) * (100% + 48px)))!important;}
+}
+
+@media(min-width:769px){html body #main .home-v2 deeplink-case-deck .v2-case-card{top:112px;}}
+
+/* 2026-12-01: full-width demo and cropped scenario artwork. */
+html body.prd-strict.training #deployment .shared-demo-media.has-video{max-width:none;width:100%;justify-self:stretch}
+html body.prd-strict.training #scenarios .scenario-feature{display:block;position:relative;overflow:hidden}
+html body.prd-strict.training #scenarios .scenario-copy{position:relative;z-index:1;width:58%}
+html body.prd-strict.training #scenarios .training-scenario-point{position:absolute;left:auto;right:-70px;top:50%;bottom:auto;width:65%;height:150%;transform:translateY(-50%);overflow:visible;z-index:0;pointer-events:none}
+html body.prd-strict.training #scenarios .training-scenario-point img{width:100%;height:100%;object-fit:contain}
+@media(max-width:767px){
+ html body.prd-strict.training #scenarios .training-scenario-point{right:-55px;width:66%;height:135%}
+}
+@media(max-width:430px){
+ html body.prd-strict.training #scenarios .scenario-feature{padding-bottom:160px}
+ html body.prd-strict.training #scenarios .scenario-copy{width:100%}
+ html body.prd-strict.training #scenarios .training-scenario-point{top:auto;bottom:-55px;right:-45px;width:85%;height:230px;transform:none}
+}
+
+/* Dec 1: heading roles and consistent case section spacing. */
+html body.prd-strict #main .evo-stage-head h3{font-size:var(--dl-type-card)!important;line-height:1.5!important;font-weight:600!important}
+html body.prd-strict.solutions #main .solution-cases-v2 .section-head{margin-bottom:calc(var(--dl-space-heading) - 20px)!important}
+
+/* Shared card radii: outer surfaces, nested surfaces, compact logo tiles. */
+html :is(body #main .home-v2, body.prd-strict main#main) :is(.product-v2-card,.v2-case-card,.ai-framework,.operator-section,.publication-page,.fd-vision,.product-feature,.scenario-feature,.deployment-description,.shared-demo-media,.access-card,.solution-core-card,.solution-prd-group:not(.solution-group-core),.solution-showcase,.evo-stage,.operator-result,.operator-square-showcase){border-radius:var(--dl-card-radius,16px)!important}
+html :is(body #main .home-v2, body.prd-strict main#main) :is(.product-v2-art,.publication-badge,.publication-row,.ai-framework-stages>li,.ai-framework-interface,.ks-ecosystem-logo,.solution-logo-group figure,.v2-ecosystem-logos figure,.partner-logo-cell,.ks-interface-art,.ks-scene-art){border-radius:var(--dl-card-radius-small,12px)!important}
+html body #main .home-v2 .core-v2-item.is-expanded::before{border-radius:var(--dl-card-radius,16px)!important}
+html body #main .home-v2 .ai-framework-header{border-radius:var(--dl-card-radius,16px) var(--dl-card-radius,16px) 0 0!important}
+
+/* Mixed inference connector reserves room for its complete API name. */
+html body #main .pd-instances{grid-template-columns:minmax(0,1fr) minmax(110px,1.3fr) minmax(0,1fr);gap:8px}
+html body #main .pd-cache{min-width:0;font-size:12px;line-height:1.6;overflow-wrap:anywhere;text-align:center}
+html body #main .pd-cache small{display:block;font-size:11px;line-height:1.6;margin-top:12px}
+html body #main .pd-instance{min-width:0}
+
+/* Shared heterogeneous inference presentation (home and training product). */
+html body #main :is(.heterogeneous-inference,#capability-panel-1){
+  --mixed-blue:#edf1f9;--mixed-blue-line:#cbd8ee;
+  --mixed-mint:#edf7f4;--mixed-mint-line:#c6e3d9;
+  --mixed-violet:#f3eff9;--mixed-violet-line:#ded2ef;
+  --mixed-sand:#f8f4ed;--mixed-sand-line:#e8dcc9;
+}
+html body #main :is(.heterogeneous-inference,#capability-panel-1) .inference-benefits{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:0 0 32px;align-items:stretch
+}
+html body #main :is(.heterogeneous-inference,#capability-panel-1) .inference-benefits article{
+  box-sizing:border-box;min-width:0;padding:24px;border:0;border-radius:var(--dl-card-radius,16px)!important;
+  background:#ffffffd9;box-shadow:0 6px 20px -18px #315b9940
+}
+html body #main :is(.heterogeneous-inference,#capability-panel-1) :is(.inference-benefits h3,.inference-board>h3){
+  color:var(--dl-text-heading,#1f2329)!important;font-size:var(--dl-type-card,20px)!important;font-weight:600!important;line-height:1.5!important
+}
+html body #main :is(.heterogeneous-inference,#capability-panel-1) .inference-benefits h3{margin:0 0 12px}
+html body #main :is(.heterogeneous-inference,#capability-panel-1) .inference-benefits p{
+  color:var(--dl-text-body,#444)!important;font-size:var(--dl-type-body,16px)!important;font-weight:400;line-height:1.75!important;margin:0
+}
+html body #main :is(.heterogeneous-inference,#capability-panel-1) :is(.inference-benefits h3,.inference-benefits p,.inference-board>h3)>span{
+  font-size:inherit!important;font-weight:inherit!important;line-height:inherit!important;color:inherit!important
+}
+html body #main :is(.heterogeneous-inference,#capability-panel-1) .inference-board{
+  padding:32px;background:#fff;border:1px solid #e1eaf7;border-radius:var(--dl-card-radius,16px)!important;box-sizing:border-box
+}
+html body #main :is(.heterogeneous-inference,#capability-panel-1) .inference-board>h3{margin:0 0 28px}
+html body #main :is(.heterogeneous-inference,#capability-panel-1) .infer-layer{
+  background:var(--mixed-blue);border-color:var(--mixed-blue-line)
+}
+html body #main :is(.heterogeneous-inference,#capability-panel-1) .infer-layer:nth-child(2){
+  background:var(--mixed-mint);border-color:var(--mixed-mint-line)
+}
+html body #main :is(.heterogeneous-inference,#capability-panel-1) .infer-layer:nth-child(4){
+  background:var(--mixed-violet);border-color:var(--mixed-violet-line)
+}
+html body #main :is(.heterogeneous-inference,#capability-panel-1) .infer-layer:nth-child(5){
+  background:var(--mixed-sand);border-color:var(--mixed-sand-line)
+}
+html body #main :is(.heterogeneous-inference,#capability-panel-1) .infer-layer .cap-cell{
+  background:#fff;border-color:var(--mixed-blue-line)
+}
+html body #main :is(.heterogeneous-inference,#capability-panel-1) .infer-layer:nth-child(4) .infer-strong{
+  background:var(--mixed-violet);border-color:var(--mixed-violet-line)
+}
+html body #main :is(.heterogeneous-inference,#capability-panel-1) .pd-flow{background:#fff;border-color:#e1eaf6}
+html body #main :is(.heterogeneous-inference,#capability-panel-1) .pd-flow>.cap-cell{
+  background:var(--mixed-blue);border-color:var(--mixed-blue-line)
+}
+html body #main :is(.heterogeneous-inference,#capability-panel-1) .pd-instance:first-child{
+  background:var(--mixed-blue);border-color:var(--mixed-blue-line);box-shadow:none
+}
+html body #main :is(.heterogeneous-inference,#capability-panel-1) .pd-instance:last-child{
+  background:var(--mixed-mint);border-color:var(--mixed-mint-line);box-shadow:none
+}
+html body #main :is(.heterogeneous-inference,#capability-panel-1) .pd-instance>.cap-cell{background:#fff}
+html body #main :is(.heterogeneous-inference,#capability-panel-1) .pd-instance:last-child>.cap-cell,
+html body #main :is(.heterogeneous-inference,#capability-panel-1) .pd-hardware>div:last-child .cap-cell{
+  border-color:var(--mixed-mint-line)
+}
+html body #main :is(.heterogeneous-inference,#capability-panel-1) .pd-hardware>div:first-child .cap-cell{background:var(--mixed-blue);border-color:var(--mixed-blue-line)}
+html body #main :is(.heterogeneous-inference,#capability-panel-1) .pd-hardware>div:last-child .cap-cell{background:var(--mixed-mint)}
+html body #main :is(.heterogeneous-inference,#capability-panel-1) :is(.infer-layer h4,.infer-layer h5,.cap-cell,.pd-instance,.pd-cache,.pd-link){
+  color:var(--dl-text-body,#444)!important
+}
+html body #main :is(.heterogeneous-inference,#capability-panel-1) :is(.infer-layer h4,.infer-layer h5,.cap-cell,.pd-instance,.pd-cache,.pd-link) span{
+  color:inherit!important;font-size:inherit!important
+}
+@media(max-width:767px){
+ html body #main :is(.heterogeneous-inference,#capability-panel-1) .inference-benefits{grid-template-columns:1fr;gap:12px;margin-bottom:24px}
+ html body #main :is(.heterogeneous-inference,#capability-panel-1) .inference-benefits article{padding:20px}
+ html body #main :is(.heterogeneous-inference,#capability-panel-1) .inference-board{padding:22px 14px}
+ html body #main :is(.heterogeneous-inference,#capability-panel-1) .pd-instances{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr) minmax(0,1fr);gap:6px}
+}
+
+html body #main :is(.heterogeneous-inference,#capability-panel-1) :is(.inference-board,.inference-diagram,.infer-layer,.pd-flow){
+  font-size:12px;line-height:1.5
+}
+html body #main :is(.heterogeneous-inference,#capability-panel-1) :is(.infer-layer h4,.infer-layer h5,.pd-instance){line-height:1.5}

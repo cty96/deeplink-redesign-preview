@@ -4,7 +4,7 @@ html body #main .home-v2 .home-architecture-surface { background:#fff!important;
 html body #main .home-v2 :is(.home-core-features,#technology .fd-part-key,.home-surface:has(>#news),.fd-part-02,.fd-standard) { background:#f9fafb!important; }
 html body #main .home-v2 :is(.home-surface:has(>#products),.home-surface:has(>#solution),.home-surface:has(>#academic),.home-evaluation,.home-evaluation>.compass) { background:#fff!important; }
 html body #main .home-v2 .home-surface:has(>#case) { background:#fff!important; }
-html body #main .home-v2 .product-v2-art { background:linear-gradient(180deg,#fff -29.459%,#3373ff 33.991%,#000 111.54%); }
+html body #main .home-v2 .product-v2-art { background:#e8f0fc; }
 html body #main .home-v2 #framework .framework-container { margin:0; }
 html body #main .home-v2 #framework .framework-container-desc { width:min(800px,100%);font-size:16px;line-height:28px;color:#1c2f4a; }
 html body #main .home-v2 #framework .architecture-v3 { width:min(1100px,100%);margin:48px auto 0;padding:28px;display:grid;grid-template-columns:minmax(0,1fr) 74px;gap:16px;border:0;border-radius:24px;background:rgba(255,255,255,.3)!important;box-shadow:none!important; }
@@ -142,3 +142,9 @@ html body #main .home-v2 #framework .architecture-v3 .architecture-validation p>
 html body #main .home-v2 #academic .publication-row:first-child { border-radius:20px 20px 0 0; }
 html body #main .home-v2 #academic .publication-row:last-child { border-radius:0 0 20px 20px; }
 html body #main .home-v2 #academic .publication-row:only-child { border-radius:20px; }
+
+/* Joined architecture cards: square adjoining edges, rounded exterior only. */
+html body #main .home-v2 #framework .architecture-v3 .application-scenario p{border-radius:0 0 var(--dl-card-radius-small,12px) var(--dl-card-radius-small,12px)!important}
+html body #main .home-v2 #framework .architecture-v3 :is(.application-scenario h4,.toolchain-group h5,.product-surface h4){border-radius:var(--dl-card-radius-small,12px) var(--dl-card-radius-small,12px) 0 0!important}
+html body #main .home-v2 #framework .architecture-v3 :is(.toolchain-group>.feature-nodes,.product-surface>.product-nodes){border-radius:0 0 var(--dl-card-radius-small,12px) var(--dl-card-radius-small,12px)!important}
+html body #main .home-v2 .pane-content-special .pane-item{border-radius:var(--dl-card-radius,16px)!important}

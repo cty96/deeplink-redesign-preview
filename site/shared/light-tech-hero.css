@@ -1,0 +1,148 @@
+/* One light, high-key banner family, scoped to the four redesigned pages. */
+html body #main .home-v2 .revision-brand.light-tech-hero,
+html body.prd-strict:is(.training,.kernelswift,.solutions) main#main .modern-hero.light-tech-hero {
+  position:relative; isolation:isolate; overflow:hidden; box-sizing:border-box;
+  min-height:700px!important; height:auto!important; padding:0!important;
+  background:linear-gradient(110deg,#f8fbff 0%,#f3f7fc 48%,#eaf2fc 100%)!important;
+  border:0!important;
+}
+html body #main .home-v2 .revision-brand.light-tech-hero::before,
+html body #main .home-v2 .revision-brand.light-tech-hero::after,
+html body.prd-strict:is(.training,.kernelswift,.solutions) main#main .modern-hero.light-tech-hero::before,
+html body.prd-strict:is(.training,.kernelswift,.solutions) main#main .modern-hero.light-tech-hero::after {
+  display:none!important;content:none!important;background:none!important;
+}
+html body.prd-strict:is(.training,.kernelswift) main#main .modern-hero.light-tech-hero>.wrap {
+  width:min(1200px,calc(100% - 80px));max-width:1200px;margin:0 auto;
+  padding:0!important;min-height:0!important;position:relative;
+}
+html body #main .home-v2 .revision-brand.light-tech-hero>.revision-brand-inner,
+html body.prd-strict:is(.training,.kernelswift) main#main .modern-hero.light-tech-hero .hero-grid,
+html body.prd-strict.solutions main#main .solution-hero.light-tech-hero>.wrap {
+  display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px;
+  align-items:center;min-height:700px!important;height:auto!important;
+  box-sizing:border-box;padding:56px 0!important;position:relative;
+}
+html body #main .home-v2 .revision-brand.light-tech-hero>.revision-brand-inner,
+html body.prd-strict.solutions main#main .solution-hero.light-tech-hero>.wrap {
+  width:min(1200px,calc(100% - 80px));max-width:1200px;margin:0 auto;
+}
+html body #main .home-v2 .revision-brand.light-tech-hero .revision-brand-copy,
+html body.prd-strict:is(.training,.kernelswift,.solutions) main#main .modern-hero.light-tech-hero :is(.hero-copy,.solution-hero-copy) {
+  position:relative;inset:auto;z-index:1;min-width:0;width:100%;max-width:100%;
+  margin:0;padding:0!important;background:none;
+}
+html body #main .home-v2 .light-tech-hero .revision-eyebrow {
+  margin:0 0 24px;font-size:18px!important;font-weight:600!important;line-height:1.5!important;
+}
+html body #main .home-v2 .light-tech-hero h1 {
+  margin:0 0 28px!important;font-size:clamp(30px,3.8vw,48px)!important;
+  line-height:1.28!important;font-weight:600!important;letter-spacing:-.02em!important;text-wrap:balance;
+}
+html body #main .home-v2 .light-tech-hero h1 span {display:block;white-space:normal}
+html body #main .home-v2 .light-tech-hero .revision-brand-copy>p:not(.revision-eyebrow) {
+  max-width:100%!important;margin:0 0 16px!important;
+}
+html body #main .home-v2 .light-tech-hero .revision-brand-copy>p:last-child{margin-bottom:0!important}
+html body.prd-strict:is(.training,.kernelswift,.solutions) main#main .light-tech-hero h1 {
+  font-size:clamp(38px,4.35vw,56px)!important;font-weight:600!important;line-height:1.25!important;
+  letter-spacing:-.025em!important;margin:0;text-wrap:balance;
+}
+html body.prd-strict:is(.training,.kernelswift,.solutions) main#main .light-tech-hero :is(.lead,.solution-lead) {
+  font-size:18px!important;font-weight:400!important;line-height:1.7!important;
+  margin:24px 0 16px;max-width:100%;
+}
+html body.prd-strict:is(.training,.kernelswift,.solutions) main#main .light-tech-hero :is(.intro,.solution-intro) {
+  max-width:100%;margin:0;
+}
+html body.prd-strict:is(.training,.kernelswift,.solutions) main#main .light-tech-hero .hero-name {
+  font-size:18px!important;font-weight:600!important;line-height:1.5!important;
+  margin:0 0 20px;letter-spacing:0!important;
+}
+html body #main .light-tech-hero .light-tech-hero-art {
+  width:100%;max-width:600px;aspect-ratio:1/1;justify-self:end;align-self:center;
+  display:block;margin:0;position:relative;min-width:0;overflow:visible;background:none;
+  border:0;border-radius:0;box-shadow:none;pointer-events:none;
+}
+html body #main .light-tech-hero .light-tech-hero-art img {
+  display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;max-width:none;
+  /* Feather the light backdrop into the banner canvas, leaving the subject clear. */
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent),linear-gradient(0deg,transparent,#000 5%,#000 95%,transparent);
+  -webkit-mask-composite:source-in;
+  mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent),linear-gradient(0deg,transparent,#000 5%,#000 95%,transparent);
+  mask-composite:intersect;
+}
+html body.prd-strict:is(.kernelswift,.solutions) main#main .light-tech-hero .solution-consult{
+  display:inline-flex;align-items:center;justify-content:center;gap:14px;
+  background:var(--dl-text-brand,#0d53de)!important;border-color:var(--dl-text-brand,#0d53de)!important;
+  color:#fff!important;
+}
+html body.prd-strict:is(.kernelswift,.solutions) main#main .light-tech-hero .solution-consult:hover {
+  background:#1046ba!important;border-color:#1046ba!important;
+}
+html body.prd-strict:is(.kernelswift,.solutions) main#main .light-tech-hero .solution-consult-icon{
+  filter:brightness(0) invert(1);
+}
+/* Layered semantic text roles override the old dark hero's inverse text. */
+@layer deeplink-home-text {
+  html body #main .home-v2 .light-tech-hero .revision-brand-copy,
+  html body #main .home-v2 .light-tech-hero .revision-brand-copy>p:not(.revision-eyebrow),
+  html body #main .home-v2 .light-tech-hero .revision-brand-copy>p:not(.revision-eyebrow) :where(*){
+    color:var(--dl-text-body,#444)!important
+  }
+  html body #main .home-v2 .light-tech-hero .revision-brand-copy h1,
+  html body #main .home-v2 .light-tech-hero .revision-brand-copy h1 :where(*) {
+    color:var(--dl-text-heading,#1f2329)!important
+  }
+  html body #main .home-v2 .light-tech-hero .revision-brand-copy .revision-eyebrow {
+    color:var(--dl-text-brand,#0d53de)!important
+  }
+}
+@layer deeplink-page-text {
+  html body.prd-strict:is(.training,.kernelswift,.solutions) main#main .modern-hero.light-tech-hero :is(.hero-copy,.solution-hero-copy),
+  html body.prd-strict:is(.training,.kernelswift,.solutions) main#main .modern-hero.light-tech-hero :is(.hero-copy,.solution-hero-copy) :where(p,p *) {
+    color:var(--dl-text-body,#444)!important;
+  }
+  html body.prd-strict:is(.training,.kernelswift,.solutions) main#main .modern-hero.light-tech-hero :is(.hero-copy,.solution-hero-copy) :is(h1,h1 *) {
+    color:var(--dl-text-heading,#1f2329)!important;
+  }
+  html body.prd-strict:is(.training,.kernelswift,.solutions) main#main .modern-hero.light-tech-hero :is(.hero-copy,.solution-hero-copy) h1 .hero-name {
+    color:var(--dl-text-brand,#0d53de)!important;
+  }
+  html body.prd-strict:is(.kernelswift,.solutions) main#main .modern-hero.light-tech-hero .solution-consult{
+    background:var(--dl-text-brand,#0d53de)!important;border-color:var(--dl-text-brand,#0d53de)!important;color:#fff!important
+  }
+  html body.prd-strict:is(.kernelswift,.solutions) main#main .modern-hero.light-tech-hero .solution-consult :where(*) {
+    color:#fff!important
+  }
+  html body.prd-strict:is(.kernelswift,.solutions) main#main .modern-hero.light-tech-hero .solution-consult:hover{
+    background:#1046ba!important;border-color:#1046ba!important
+  }
+}
+@media(max-width:1100px) and (min-width:769px){
+  html body #main .home-v2 .revision-brand.light-tech-hero>.revision-brand-inner,
+  html body.prd-strict:is(.training,.kernelswift) main#main .modern-hero.light-tech-hero .hero-grid,
+  html body.prd-strict.solutions main#main .solution-hero.light-tech-hero>.wrap{gap:24px}
+}
+@media(max-width:768px){
+  html body #main .home-v2 .revision-brand.light-tech-hero,
+  html body.prd-strict:is(.training,.kernelswift,.solutions) main#main .modern-hero.light-tech-hero{min-height:0!important}
+  html body #main .home-v2 .revision-brand.light-tech-hero>.revision-brand-inner,
+  html body.prd-strict:is(.training,.kernelswift) main#main .modern-hero.light-tech-hero .hero-grid,
+  html body.prd-strict.solutions main#main .solution-hero.light-tech-hero>.wrap{
+    grid-template-columns:minmax(0,1fr);gap:24px;min-height:0!important;padding:48px 0 28px!important
+  }
+  html body #main .home-v2 .revision-brand.light-tech-hero>.revision-brand-inner,
+  html body.prd-strict:is(.training,.kernelswift,.solutions) main#main .modern-hero.light-tech-hero>.wrap{
+    width:calc(100% - 40px)
+  }
+  html body #main .home-v2 .light-tech-hero h1{font-size:clamp(28px,7.6vw,40px)!important;line-height:1.3!important}
+  html body.prd-strict:is(.training,.kernelswift,.solutions) main#main .light-tech-hero h1{font-size:clamp(36px,8vw,46px)!important}
+  html body #main .light-tech-hero .light-tech-hero-art{width:100%;max-width:440px;justify-self:center}
+}
+
+/* The old solution introduction used a more specific solid backdrop and masked arrow. */
+html body.prd-strict.solutions main#main>#introduction.solution-hero.light-tech-hero {
+  background:linear-gradient(110deg,#f8fbff 0%,#f3f7fc 48%,#eaf2fc 100%)!important;
+}
+html body.prd-strict.solutions main#main #introduction.light-tech-hero .solution-consult::after{background:#fff}
