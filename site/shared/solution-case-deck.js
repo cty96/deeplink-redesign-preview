@@ -62,7 +62,7 @@
         const visible=flat?Math.abs(distance)<=(mobile?0:1):Math.abs(distance)<=3;
         card.style.setProperty('--case-offset',distance);
         card.style.setProperty('--case-flat-offset',distance);
-        card.style.setProperty('--case-x',([0,460,345,670][depth]*Math.sign(distance))+'px');
+        card.style.setProperty('--case-x',([0,375,275,510][depth]*Math.sign(distance))+'px');
         card.style.setProperty('--case-y',[0,-18,-125,-95][depth]+'px');
         card.style.setProperty('--case-opacity',visible?[1,.9,.28,.16][depth]:0);
         card.style.setProperty('--case-scale',[1,.78,.52,.40][depth]);

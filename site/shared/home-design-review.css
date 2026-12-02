@@ -151,10 +151,10 @@ html body #main .home-v2 .pane-content-special .pane-item{border-radius:var(--dl
 
 /* Reference-locked homepage case arc and copied ecosystem. */
 @media(min-width:769px){
- html body #main .home-v2 deeplink-case-deck .v2-case-card{width:480px;top:150px;}
+ html body #main .home-v2 deeplink-case-deck .v2-case-card{width:380px;top:150px;}
  html body #main .home-v2 deeplink-case-deck .v2-case-card:not(.is-active){filter:none;}
 }
-html body #main .home-v2 .home-ecosystem{padding:96px 0 0;background:#f7faff;overflow:hidden;}
+html body #main .home-v2 .home-ecosystem{padding:96px 0 0;background:#f9fafb;overflow:hidden;}
 html body #main .home-v2 .home-ecosystem>.wrap{width:min(1200px,calc(100% - 80px));margin:auto;}
 html body #main .home-v2 .home-ecosystem h2{text-align:center;margin:0 0 48px;font-size:32px;font-weight:600;color:#1f2329;}
 
