@@ -33,7 +33,7 @@ html body.prd-strict:is(.training,.kernelswift,.solutions) main#main .modern-her
   margin:0;padding:0!important;background:none;
 }
 html body #main .home-v2 .light-tech-hero .revision-eyebrow {
-  margin:0 0 24px;font-size:18px!important;font-weight:600!important;line-height:1.5!important;
+  margin:0 0 24px;font-size:28px!important;font-weight:600!important;line-height:1.5!important;
 }
 html body #main .home-v2 .light-tech-hero h1 {
   margin:0 0 28px!important;font-size:clamp(30px,3.8vw,48px)!important;

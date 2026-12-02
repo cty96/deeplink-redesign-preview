@@ -1,6 +1,6 @@
-/* User-supplied scene set, 2026-11-04: preserve original color, proportions and complete composition. */
+/* Keep the full 2:1 illustration in the stacked mobile layout. */
 html body.prd-strict.kernelswift #scenarios .scene-integrated .ks-scene-art.user-scenario-art {
-  aspect-ratio:2048 / 832;
+  aspect-ratio:2 / 1;
   background:transparent;
   overflow:hidden;
 }
@@ -15,4 +15,63 @@ html body.prd-strict.kernelswift #scenarios .ks-scene-art.user-scenario-art img 
   opacity:1;
   -webkit-mask-image:none;
   mask-image:none;
+}
+
+/* On two-column layouts the selected text determines the art height. */
+@media (min-width:769px) {
+  html body.prd-strict.kernelswift #scenarios .scene-integrated {
+    align-items:stretch;
+  }
+  html body.prd-strict.kernelswift #scenarios .ks-scene-panels {
+    position:relative;
+    align-self:stretch;
+  }
+  html body.prd-strict.kernelswift #scenarios .ks-scene-panel:not([hidden]) {
+    position:absolute;
+    inset:0;
+  }
+  html body.prd-strict.kernelswift #scenarios .scene-integrated .ks-scene-art.user-scenario-art {
+    height:100%;
+    aspect-ratio:auto;
+  }
+  html body.prd-strict.kernelswift #scenarios .ks-scene-art.user-scenario-art img {
+    height:100%;
+    object-fit:cover;
+  }
+}
+
+/* Mirror the homepage Solutions tabs while keeping the selected scene description. */
+html body.prd-strict.kernelswift #scenarios .scene-integrated > .tabs {
+  gap:16px;
+}
+html body.prd-strict.kernelswift #scenarios .scene-integrated > .tabs > .tab {
+  background:none;
+  border:0;
+  border-bottom:2px solid transparent;
+  border-radius:0;
+  box-shadow:none;
+  padding:14px 0;
+}
+html body.prd-strict.kernelswift #scenarios .scene-integrated > .tabs > .tab[aria-selected="true"] {
+  border-bottom-color:var(--dl-text-brand,#0d53de);
+}
+html body.prd-strict.kernelswift #scenarios .scene-integrated > .tabs > .tab:focus-visible {
+  outline:2px solid #87a9db;
+  outline-offset:4px;
+}
+
+@layer deeplink-page-text {
+  body.prd-strict.kernelswift main #scenarios .scene-integrated > .tabs .feature-title {
+    color:var(--dl-text-body,#444) !important;
+    font-size:var(--dl-type-tab,20px) !important;
+    font-weight:500 !important;
+  }
+  body.prd-strict.kernelswift main #scenarios .scene-integrated > .tabs .tab[aria-selected="true"] .feature-title {
+    color:var(--dl-text-brand,#0d53de) !important;
+    font-weight:600 !important;
+  }
+}
+
+html body.prd-strict.kernelswift #scenarios .scene-integrated > .tabs > .tab:first-child {
+  border-top:0;
 }

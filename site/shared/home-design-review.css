@@ -148,3 +148,105 @@ html body #main .home-v2 #framework .architecture-v3 .application-scenario p{bor
 html body #main .home-v2 #framework .architecture-v3 :is(.application-scenario h4,.toolchain-group h5,.product-surface h4){border-radius:var(--dl-card-radius-small,12px) var(--dl-card-radius-small,12px) 0 0!important}
 html body #main .home-v2 #framework .architecture-v3 :is(.toolchain-group>.feature-nodes,.product-surface>.product-nodes){border-radius:0 0 var(--dl-card-radius-small,12px) var(--dl-card-radius-small,12px)!important}
 html body #main .home-v2 .pane-content-special .pane-item{border-radius:var(--dl-card-radius,16px)!important}
+
+/* Reference-locked homepage case arc and copied ecosystem. */
+@media(min-width:769px){
+ html body #main .home-v2 deeplink-case-deck .v2-case-card{width:480px;top:150px;}
+ html body #main .home-v2 deeplink-case-deck .v2-case-card:not(.is-active){filter:none;}
+}
+html body #main .home-v2 .home-ecosystem{padding:96px 0 0;background:#f7faff;overflow:hidden;}
+html body #main .home-v2 .home-ecosystem>.wrap{width:min(1200px,calc(100% - 80px));margin:auto;}
+html body #main .home-v2 .home-ecosystem h2{text-align:center;margin:0 0 48px;font-size:32px;font-weight:600;color:#1f2329;}
+
+.home-v2 .home-ecosystem .geo-stage {
+  position:relative;
+  left:50%;
+  transform:translateX(-50%);
+  width:min(1440px,calc(100vw - 64px));
+  max-width:none;
+  aspect-ratio:2360 / 660;
+  margin:40px 0 0;
+}
+.home-v2 .home-ecosystem .geo-map-canvas{position:absolute;inset:0;}
+.home-v2 .home-ecosystem .geo-map-canvas>svg{width:100%;height:100%;max-width:none;display:block;margin:0;}
+.home-v2 .home-ecosystem .geo-province {
+  fill:#78aaff;
+  stroke:#4386ed;
+  stroke-width:1.2;
+  fill-opacity:0;
+  stroke-opacity:0;
+  pointer-events:none;
+  transition:fill-opacity .3s,stroke-opacity .3s;
+}
+.home-v2 .home-ecosystem .geo-region.is-active .geo-province {
+  fill-opacity:.42;
+  stroke-opacity:.9;
+}
+.home-v2 .home-ecosystem .geo-pin { cursor:pointer; }
+.home-v2 .home-ecosystem .geo-region.is-active .geo-pin {
+  fill:#276de0;
+  filter:drop-shadow(0 0 4px #518ae899);
+}
+.home-v2 .home-ecosystem .geo-pulse {
+  pointer-events:none;
+  transform-box:fill-box;
+  transform-origin:center;
+}
+.home-v2 .home-ecosystem .geo-region.is-active .geo-pulse {
+  animation:home-geo-spotlight 2.4s ease-out infinite;
+}
+@keyframes home-geo-spotlight {
+  0% { transform:scale(.65); opacity:.42; }
+  80%, 100% { transform:scale(2.15); opacity:0; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .home-v2 .home-ecosystem .geo-province { transition:none; }
+  .home-v2 .home-ecosystem .geo-region.is-active .geo-pulse { animation:none; }
+}
+.home-v2 .home-ecosystem .geo-label{position:absolute;left:var(--map-x);top:var(--map-y);transform:translate(-50%,-100%);background:none;border:0;color:#526277;padding:3px;font-size:12px;cursor:pointer;border-radius:4px;pointer-events:auto;}
+.home-v2 .home-ecosystem .geo-label.is-spotlight {
+  background:#e4efff;
+  color:#0d53de;
+}
+.home-v2 .home-ecosystem .geo-label:focus-visible {
+  outline:2px solid #397bea;
+  outline-offset:2px;
+}
+@media(max-width:768px){
+ html body #main .home-v2 .home-ecosystem{padding-top:64px;}
+ html body #main .home-v2 .home-ecosystem>.wrap{width:calc(100% - 40px);}
+ .home-v2 .home-ecosystem .geo-stage{width:100%;margin-top:24px;}
+ .home-v2 .home-ecosystem .geo-label{font-size:8px;}
+}
+
+.home-v2 .home-ecosystem .geo-map-canvas>.geo-map-leaders{position:absolute;inset:0;pointer-events:none;}
+.home-v2 .home-ecosystem .geo-map-leaders line{stroke:#9db8ed;stroke-width:1;}
+.home-v2 .home-ecosystem .geo-leader-mobile{display:none;}
+
+/* Emphasize the selected milestone within the arc. */
+html body #main .home-v2 .chronology-event .chronology-date {
+  display:inline-flex;
+  align-items:center;
+  gap:4px;
+  padding:4px 12px;
+  margin:0 0 12px;
+  border:1px solid #c9daf8;
+  border-radius:999px;
+  background:#f5f9ff;
+  color:#235dbd !important;
+  font-weight:650;
+  font-variant-numeric:tabular-nums;
+}
+html body #main .home-v2 .chronology-event .chronology-date span {
+  color:inherit !important;
+  font-size:inherit !important;
+  font-weight:500;
+}
+html body #main .home-v2 .chronology-event h3 {
+  max-width:700px;
+  margin:0 auto;
+  font-size:clamp(17px,2vw,26px) !important;
+  line-height:1.5 !important;
+  font-weight:650 !important;
+  color:#1c2f4a !important;
+}

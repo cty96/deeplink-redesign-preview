@@ -49,7 +49,7 @@
       this.cards.forEach(card=>card.style.height='auto');
       const height=Math.ceil(Math.max(...this.cards.map(card=>card.scrollHeight)));
       this.cards.forEach(card=>card.style.height=height+'px');
-      this.querySelector('.v2-case-viewport').style.height=(height+(flat?40:mobile?80:132))+'px';
+      this.querySelector('.v2-case-viewport').style.height=(height+(flat?40:mobile?80:182))+'px';
       this.select(this.active,false);
     }
     select(index,announce=true){
@@ -62,10 +62,10 @@
         const visible=flat?Math.abs(distance)<=(mobile?0:1):Math.abs(distance)<=3;
         card.style.setProperty('--case-offset',distance);
         card.style.setProperty('--case-flat-offset',distance);
-        card.style.setProperty('--case-x',([0,411.6,537.6,625][depth]*Math.sign(distance))+'px');
-        card.style.setProperty('--case-y',[0,-28,-64,-84][depth]+'px');
-        card.style.setProperty('--case-opacity',visible?[1,.84,.55,.35][depth]:0);
-        card.style.setProperty('--case-scale',[1,.78,.56,.45][depth]);
+        card.style.setProperty('--case-x',([0,460,345,670][depth]*Math.sign(distance))+'px');
+        card.style.setProperty('--case-y',[0,-18,-125,-95][depth]+'px');
+        card.style.setProperty('--case-opacity',visible?[1,.9,.28,.16][depth]:0);
+        card.style.setProperty('--case-scale',[1,.78,.52,.40][depth]);
         card.style.zIndex=10-depth;
         card.style.visibility=visible?'visible':'hidden';
         card.style.pointerEvents=visible?'auto':'none';

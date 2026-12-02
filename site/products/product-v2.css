@@ -250,3 +250,46 @@ html body #main :is(.heterogeneous-inference,#capability-panel-1) :is(.inference
   font-size:12px;line-height:1.5
 }
 html body #main :is(.heterogeneous-inference,#capability-panel-1) :is(.infer-layer h4,.infer-layer h5,.pd-instance){line-height:1.5}
+
+/* Restore balanced space below the Solutions logo rows. */
+html body.prd-strict.solutions .solution-ecosystem-v2 {
+  padding-bottom:96px;
+}
+@media (max-width:768px) {
+  html body.prd-strict.solutions .solution-ecosystem-v2 {
+    padding-bottom:64px;
+  }
+}
+
+/* Three cards, with the current case emphasized and arrows at the edges. */
+@media (min-width:769px) {
+  html body.prd-strict.solutions #customers .section-head {
+    margin-bottom:36px !important;
+  }
+  html body.prd-strict.solutions #customers .case-style-flat .v2-case-card {
+    width:32%;
+    min-height:440px;
+    padding:clamp(20px,2.5vw,32px);
+    transform:translateX(calc(-50% + var(--case-flat-offset) * 112%)) scale(.88);
+    opacity:.56;
+  }
+  html body.prd-strict.solutions #customers .case-style-flat .v2-case-card.is-active {
+    transform:translateX(-50%) scale(1);
+    opacity:1;
+  }
+  html body.prd-strict.solutions #customers .v2-case-controls {
+    position:absolute;
+    inset:50% 0 auto;
+    margin:0;
+    transform:translateY(-50%);
+    justify-content:space-between;
+    pointer-events:none;
+    z-index:12;
+  }
+  html body.prd-strict.solutions #customers .v2-case-controls > button {
+    pointer-events:auto;
+    width:clamp(44px,5vw,66px);
+    height:clamp(44px,5vw,66px);
+    background:#f5f8fdeb;
+  }
+}
