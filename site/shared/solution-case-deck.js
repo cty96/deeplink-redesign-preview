@@ -49,7 +49,7 @@
       this.cards.forEach(card=>card.style.height='auto');
       const height=Math.ceil(Math.max(...this.cards.map(card=>card.scrollHeight)));
       this.cards.forEach(card=>card.style.height=height+'px');
-      this.querySelector('.v2-case-viewport').style.height=(height+(flat?40:mobile?80:182))+'px';
+      this.querySelector('.v2-case-viewport').style.height=(height+(flat?40:mobile?20:64))+'px';
       this.select(this.active,false);
     }
     select(index,announce=true){

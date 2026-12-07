@@ -250,3 +250,19 @@ html body #main .home-v2 .chronology-event h3 {
   font-weight:650 !important;
   color:#1c2f4a !important;
 }
+
+/* Align mobile heading-to-content spacing with other homepage sections. */
+@media (max-width:768px) {
+ html body #main .home-v2 #products > h2 { margin-bottom:32px!important; }
+ html body #main .home-v2 .home-ecosystem h2 { margin-bottom:32px!important; }
+}
+
+/* Keep the visible featured case aligned to the heading rhythm. */
+html body #main .home-v2 deeplink-case-deck { min-height:0; }
+@media (min-width:769px) {
+ html body #main .home-v2 #case > .fd-title-sy { margin-bottom:16px!important; }
+ html body #main .home-v2 deeplink-case-deck .v2-case-card { top:32px; }
+}
+@media (max-width:768px) {
+ html body #main .home-v2 deeplink-case-deck .v2-case-card { top:0; }
+}

@@ -293,3 +293,8 @@ html body.prd-strict.solutions .solution-ecosystem-v2 {
     background:#f5f8fdeb;
   }
 }
+
+/* Match mobile ecosystem heading spacing to the other main sections. */
+@media (max-width:768px) {
+ html body.prd-strict.solutions .solution-ecosystem-v2 .section-head { margin-bottom:32px!important; }
+}
