@@ -224,8 +224,8 @@ html body.kernelswift .ks-hero-controls button:focus-visible {
 html body.kernelswift .ks-hero-controls button[data-hero-go] { text-align: center; }
 @layer deeplink-page-text {
   html body.prd-strict.kernelswift main#main .light-tech-hero .ks-benchmark-slide h2 {
-    font-size: min(56px, 9cqi) !important;
-    white-space: nowrap;
+    font-size: clamp(36px, calc(21px + 2.734375vw), 56px) !important;
+    white-space: normal;
     line-height: 1.25 !important;
     font-weight: 600 !important;
     color: var(--dl-text-brand) !important;

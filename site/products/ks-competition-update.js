@@ -10,7 +10,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }));
   let countFrame;
   let index = 0, timer, elapsed = 0, startedAt = 0;
-  const duration = 8000;
+  const duration = 4000;
   let hovering = false, focused = false;
 
   function updateCounters(animate) {
