@@ -1,22 +1,8 @@
+@import "design-tokens.css?v=1";
+
 /* Shared type roles. Explicit overrides reconcile the older scoped page styles.
    Diagram labels, metrics, logos, code and legal emphasis retain their own roles. */
-:root {
-  --dl-font-sans: -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
-  --dl-type-hero:56px;
-  --dl-type-section:32px;
-  --dl-type-subsection:24px;
-  --dl-type-card:20px;
-  --dl-type-lead:18px;
-  --dl-type-body:16px;
-  --dl-type-ui:14px;
-  --dl-type-tab:20px;
-  --dl-type-caption:12px;
-  --dl-text-heading:#1f2329;
-  --dl-text-body:#444444;
-  --dl-text-muted:#737373;
-  --dl-text-brand:#0d53de;
-  --dl-text-inverse:#ffffff;
-}
+
 body,button,input,select,textarea { font-family:var(--dl-font-sans); }
 :is(.fd-navigation-wrap,.partners-wrap,.verification-wrap,.kernelswift-page,.form-container,.registration-info-page,.fd-page-wrapper,.fd-agreement-wrap),
 body:is(.prd-strict,.solutions) { font-family:var(--dl-font-sans) !important; }
@@ -104,7 +90,7 @@ body:is(.prd-strict,.solutions) :is(h1,h2,h3,h4,p,button,label,input,textarea,[r
 .partners-wrap :is(td,th),.fd-table-content :is(td,th) { font-size:var(--dl-type-body) !important; line-height:1.7 !important; }
 
 @media(max-width:768px) {
-  :root { --dl-type-hero:32px; --dl-type-section:24px; --dl-type-subsection:20px; --dl-type-card:20px; --dl-type-lead:16px; --dl-type-ui:13px; }
+
   :is(.revision-brand h1,.prd-strict .modern-hero h1,.solutions .modern-hero h1,.partners-wrap .partners-plan,.verification-wrap .partners-plan,.kernelswift-page .h-title) { letter-spacing:-.015em !important; }
   :is(.core-feature-tagline,.section-subtitle,.prd-section-subtitle,.solution-module-heading p) { font-size:var(--dl-type-body) !important; }
 }

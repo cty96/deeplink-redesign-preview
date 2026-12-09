@@ -1,6 +1,6 @@
 /* Reference lock: Twain's airy, large-type hero and softly moving glass depth.
    All hero visuals are native animated glass layers; no raster artwork is used. */
-:root { --dl-hero-height:700px; --dl-type-hero:56px; }
+:root { --dl-hero-height:700px; }
 :is(.revision-brand,.prd-strict .modern-hero,.solutions .solution-hero.modern-hero,
  .partners-wrap>.banner,.verification-wrap>.banner,.kernelswift-page .hero) {
  position:relative; isolation:isolate; overflow:hidden; box-sizing:border-box;
@@ -70,7 +70,7 @@
 .training .training-interface-art img { display:block; width:100%; height:100%; object-fit:contain; }
 @media(max-width:1000px) and (min-width:769px) { .revision-brand-copy { width:86%; } .modern-hero:before { background:linear-gradient(90deg,#fcfdff 0%,#fcfdfff0 28%,#fcfdff5c 70%,transparent); } }
 @media(max-width:768px) {
- :root { --dl-type-hero:32px; --dl-hero-height:700px; }
+ :root { --dl-hero-height:700px; }
  .revision-brand,.prd-strict .modern-hero,.solutions .solution-hero.modern-hero { min-height:var(--dl-hero-height); }
  .revision-brand { padding:64px 0 230px !important; align-items:flex-start; }
  .revision-brand-inner,.prd-strict .modern-hero>.wrap,.solutions .solution-hero.modern-hero>.wrap { width:calc(100% - 48px); }

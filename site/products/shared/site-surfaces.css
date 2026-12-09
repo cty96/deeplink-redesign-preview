@@ -1,15 +1,6 @@
 /* Shared surface roles: one light vertical finish across every marketing page.
    Layout, type, navigation controls and deliberately transparent CTAs stay independent. */
-:root {
- --dl-card-radius:16px;
- --dl-card-radius-small:12px;
- --dl-card-outline:#e3ecf8;
- --dl-card-tint:linear-gradient(180deg,#fcfdff 0%,#eff5ff 100%);
- --dl-card-white:linear-gradient(180deg,#ffffff 0%,#fbfdff 100%);
- --dl-card-inner:linear-gradient(180deg,#f8fbff 0%,#eaf2ff 100%);
- --dl-card-shadow:0 8px 24px rgba(42,77,132,.045);
- --dl-card-highlight:inset 0 1px 0 rgba(255,255,255,.95);
-}
+
 /* Feature and capability cards share the product pages' quiet blue-white material. */
 :is(.core-feature-card,.revision-product,.prd-strict .product-feature,.prd-strict .scenario-feature,
  .prd-strict .cap-story,.deployment-description,.solutions .solution-fact,.solutions .solution-showcase,
@@ -57,7 +48,7 @@
  box-shadow:var(--dl-card-shadow) !important;
 }
 @media(max-width:768px){
- :root { --dl-card-radius:14px;--dl-card-radius-small:10px; }
+
  .framework-container .architecture-board { background:transparent !important;box-shadow:none !important; }
 }
 

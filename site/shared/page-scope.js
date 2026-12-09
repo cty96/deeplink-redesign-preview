@@ -7,22 +7,22 @@
   if (home) document.write([
   "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/products/product-v2.css?v=20261201-shared-inference-r2\">",
   "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/products/flat-carousel.css\">",
-  "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/shared/site-typography.css?v=20261118-inverse-audit\">",
-  "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/shared/site-surfaces.css?v=20261029\">",
-  "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/shared/site-heroes.css?v=20261029b\">",
+  "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/shared/site-typography.css?v=ds-tokens-1\">",
+  "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/shared/site-surfaces.css?v=ds-tokens-1\">",
+  "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/shared/site-heroes.css?v=ds-tokens-1\">",
   "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/shared/site-hero-motion.css?v=20261029c\">",
   "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/shared/hero-reference-restore.css?v=20261029f\">",
   "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/shared/review-comments.css?v=20261029a\">",
   "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/shared/core-feature-accordion.css?v=3\">",
   "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/shared/home-product-stack.css?v=20261106-hover-polish\">",
   "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/shared/core-feature-reference.css?v=20261104-figma-5502-r2\">",
-  "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/shared/site-review.css?v=20261109-text-tabs\">",
+  "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/shared/site-review.css?v=ds-tokens-1\">",
   "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/products/ecosystem-v21.css?v=20261117-marquee\">",
-  "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/shared/home-v2.css?v=20261202-light-product-art\">",
-  "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/shared/home-design-review.css?v=20261207-case-rhythm\">",
+  "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/shared/home-v2.css?v=ds-tokens-1\">",
+  "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/shared/home-design-review.css?v=ds-consistency-1\">",
   "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/shared/home-operator-acceleration.css?v=20261123\">",
-  "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/shared/home-text-colors.css?v=20261118-inverse-audit\">",
+  "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/shared/home-text-colors.css?v=ds-tokens-1\">",
   "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/shared/home-text-sizes.css?v=20261126-core-hover\">",
-  "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/shared/light-tech-hero.css?v=20261202-brand\">"
+  "<link rel=\"stylesheet\" href=\"/deeplink-redesign-preview/shared/light-tech-hero.css?v=ds-consistency-1\">"
 ].join('\n'));
 })();

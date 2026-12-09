@@ -1,5 +1,5 @@
 /* Local review 2026-11-04. Type roles remain in site-typography.css. */
-:root { --dl-space-section:96px;--dl-space-heading:48px;--dl-space-card:32px;--dl-space-grid:24px; }
+
 html body.prd-strict main section.content { padding-block:var(--dl-space-section); }
 html body.prd-strict main .section-head { margin-bottom:var(--dl-space-heading); }
 html body .fd-navigation-wrap .home-surface .fd-title-sy:not(.academic-title) { margin-bottom:var(--dl-space-heading) !important; }
@@ -33,7 +33,7 @@ html body.prd-strict.training #ecosystem .geo-stage { margin:0; }
 @keyframes training-partners-scroll { to { transform:translateX(-50%); } }
 @media(max-width:1000px) { .training-partner-row { grid-template-columns:104px minmax(0,1fr);gap:24px; } }
 @media(max-width:768px) {
- :root { --dl-space-section:64px;--dl-space-heading:32px;--dl-space-card:24px;--dl-space-grid:16px; }
+
  html body .fd-navigation-wrap .fd-vision { padding:40px 24px;background-position:center bottom; }
  html body .fd-navigation-wrap .fd-vision .fd-title { margin-bottom:24px; }
  html body.prd-strict.training #scenarios .scenario-feature { padding:24px;min-height:0; }
@@ -152,7 +152,7 @@ html body .fd-navigation-wrap #standards .fd-standard-content-right-link:focus-v
 }
 
 /* Unified page rhythm, while diagram labels retain their compact semantic roles. */
-:root { --dl-content-max:1200px;--dl-type-support:16px;--dl-space-small:8px;--dl-space-copy:16px; }
+
 html body .fd-navigation-wrap .home-core-features .core-feature-grid .core-feature-card h3 { font-size:var(--dl-type-card) !important;line-height:1.5 !important; }
 html body.prd-strict main section.content>.wrap { box-sizing:border-box;width:min(var(--dl-content-max),calc(100% - 64px)) !important;max-width:var(--dl-content-max) !important;padding-inline:0 !important;margin-inline:auto; }
 html body.prd-strict .deployment-description h3,html body.prd-strict .access-card h3 { margin-bottom:var(--dl-space-copy) !important; }
@@ -199,8 +199,6 @@ html body .fd-navigation-wrap #products .product-scene-footer { margin-top:24px;
  html body .fd-navigation-wrap #technology .van-tabs__wrap { height:44px; }
  html body .fd-navigation-wrap #technology .van-tab { font-size:var(--dl-type-ui); }
 }
-
-@media(max-width:768px) { :root { --dl-type-support:14px; } }
 
 /* November content review: static partners and a transparent, closer map. */
 html body.prd-strict.training #ecosystem .eco-network-reference { gap:16px; }
@@ -260,7 +258,7 @@ html body.prd-strict.kernelswift #evolution .ks-evolution-overview>.prd-section-
 }
 
 /* 2026-11-06: section canvases use one white / pale-blue rhythm. */
-:root { --dl-canvas-white:#fff;--dl-canvas-blue:#f5f8fd; }
+
 html body .fd-navigation-wrap :is(#framework,.home-surface:has(>#products),.home-surface:has(>#case),.home-evaluation) { background:var(--dl-canvas-white) !important; }
 html body .fd-navigation-wrap :is(.home-core-features,.home-surface:has(>#solution),#technology,#technology .fd-part-key,#standards) { background:var(--dl-canvas-blue) !important; }
 html body .fd-navigation-wrap .home-evaluation>.compass { background:transparent !important; }

@@ -55,11 +55,12 @@
     select(index,announce=true){
       const count=this.items.length;this.active=(index+count)%count;
       const flat=this.classList.contains('case-style-flat');
-      const mobile=matchMedia('(max-width:768px)').matches;
+      const compact = matchMedia(flat ? '(max-width:768px)' : '(max-width:1160px)').matches;
+      const visibleDepth = compact ? 0 : flat ? 1 : 3;
       this.cards.forEach((card,i)=>{
         const distance=((i-this.active+count+Math.floor(count/2))%count)-Math.floor(count/2);
         const depth=Math.min(3,Math.abs(distance));
-        const visible=flat?Math.abs(distance)<=(mobile?0:1):Math.abs(distance)<=3;
+        const visible = Math.abs(distance) <= visibleDepth;
         card.style.setProperty('--case-offset',distance);
         card.style.setProperty('--case-flat-offset',distance);
         card.style.setProperty('--case-x',([0,375,275,510][depth]*Math.sign(distance))+'px');

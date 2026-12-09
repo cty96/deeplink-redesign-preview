@@ -1,6 +1,6 @@
 /* Figma section 5661:3525. Evaluation and standards intentionally retain their published design. */
 .home-v2 .core-v2-grid { display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:48px; }
-.home-v2 .core-v2-item { min-height:252px;padding:20px 40px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:48px;box-sizing:border-box;text-align:center; }
+.home-v2 .core-v2-item { min-height:252px;padding:20px 40px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:48px;box-sizing:border-box;text-align:center; }
 .home-v2 .core-v2-item+article { border-left:.5px solid #0008; }
 /* Figma 5639:22952 / 5755:5659–5674: original raster art and native circular mask. */
 .home-v2 .core-v2-icon { position:relative;display:block;flex:0 0 auto;width:83.8496px;height:83.8496px; }
@@ -120,7 +120,7 @@ html body .home-v2 .home-vision-v2 .fd-vision .fd-content { width:100%;color:#ff
 
 
 /* One vertical rhythm for every homepage module. Each section owns its padding once. */
-.home-v2 { --dl-space-section:96px;--dl-space-heading:48px; }
+
 html body #main .home-v2>.home-surface { padding:var(--dl-space-section) 0; }
 html body #main .home-v2>.home-surface>.fd-content { width:min(1200px,calc(100% - 80px));margin:0 auto!important;padding:0; }
 html body #main .home-v2 #framework>.fd-content { background:transparent;border-radius:0; }
@@ -141,7 +141,7 @@ html body #main .home-v2 .awards-carousel { padding:0;margin-top:var(--dl-space-
 html body #main .home-v2 .home-vision-v2 { padding:var(--dl-space-section) 0; }
 html body #main .home-v2 .home-vision-v2 .fd-vision { margin:0; }
 @media(max-width:768px) {
- .home-v2 { --dl-space-section:64px;--dl-space-heading:32px; }
+
  html body #main .home-v2>.home-surface>.fd-content,html body #main .home-v2 #products { width:calc(100% - 40px); }
 }
 
@@ -224,6 +224,8 @@ html body #main .home-v2 .core-v2-item .core-v2-description { margin:24px 0 0;co
  html body #main .home-v2 .core-v2-grid { grid-auto-rows:280px; }
  html body #main .home-v2 .core-v2-item,
  html body #main .home-v2 .core-v2-item.is-expanded { height:280px;min-height:0;margin:0;padding:20px 40px;transform:none; }
+ /* Align icon and text starts across the row, even when a description wraps. */
+ html body #main .home-v2 .core-v2-item:not(.is-expanded) { padding-top:24px; }
  /* The icon and copy are presentation only, including their animated overflow. */
  html body #main .home-v2 .core-v2-item > * { pointer-events:none; }
  html body #main .home-v2 .core-v2-item.is-expanded::before { inset:-40px 12px -56px;pointer-events:none; }

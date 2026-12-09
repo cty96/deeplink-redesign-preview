@@ -1,0 +1,173 @@
+/* KernelSwift hero carousel and competition showcase, using site design roles. */
+html body.kernelswift .ks-hero-slide:not(.is-active){display:none!important}
+html body.kernelswift .modern-hero .wrap{position:relative}
+html body.kernelswift .ks-hero-controls{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);display:flex;align-items:center;gap:10px;z-index:2}
+.ks-hero-controls button[data-hero-go]{width:9px;height:9px;padding:0;border:0;border-radius:9px;background:#adc2e5;cursor:pointer}
+.ks-hero-controls button[data-hero-go][aria-pressed=true]{width:24px;background:var(--dl-text-brand)}
+.ks-benchmark-slide h2{font-size:clamp(30px,3vw,44px);line-height:1.2;color:var(--dl-text-heading);margin:12px 0 20px}
+.ks-benchmark-lead,.ks-benchmark-value{font-size:16px;line-height:1.8;color:var(--dl-text-body)}
+.ks-benchmark-value{margin-top:12px}
+.ks-benchmark-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.ks-benchmark-tags span{background:#fff9;border:1px solid var(--dl-card-outline);border-radius:20px;padding:5px 12px;color:var(--dl-text-brand);font-size:13px}
+.ks-benchmark-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.ks-benchmark-metrics>div{min-height:135px;padding:24px;border:1px solid var(--dl-card-outline);border-radius:var(--dl-card-radius);background:#ffffffb8;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.ks-benchmark-metrics strong{font-size:clamp(40px,3.4vw,52px);line-height:1.15;color:var(--dl-text-brand)}
+.ks-benchmark-metrics small{font-size:16px}
+.ks-benchmark-metrics span{font-size:14px;line-height:1.5;color:var(--dl-text-body)}
+html body.kernelswift .ks-competition{background:var(--dl-canvas-white);padding:var(--dl-space-section) 0}
+.ks-competition-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--dl-space-grid)}
+.ks-competition-card{padding:var(--dl-space-card);border:1px solid var(--dl-card-outline);border-radius:var(--dl-card-radius);background:var(--dl-card-white);box-shadow:var(--dl-card-shadow);min-height:180px}
+.ks-competition-card h3{font-size:var(--dl-type-card);margin:0 0 4px;color:var(--dl-text-heading)}
+.ks-competition-card p{font-size:var(--dl-type-body);line-height:1.7;color:var(--dl-text-muted);margin:0}
+@media(max-width:767px){html body.kernelswift .ks-hero-controls{bottom:8px}.ks-benchmark-slide{padding-bottom:70px!important}.ks-benchmark-metrics{gap:10px}.ks-benchmark-metrics>div{min-height:110px;padding:16px}.ks-benchmark-metrics strong{font-size:clamp(30px,7vw,44px)}.ks-competition-grid{grid-template-columns:1fr}}
+
+.ks-competition-card{display:flex;flex-direction:column;align-items:flex-start}.ks-competition-card .ks-competition-account{font-size:var(--dl-type-caption)}
+
+.ks-competition-tabs{display:flex;justify-content:center;gap:40px;border-bottom:1px solid var(--dl-card-outline);margin:0 0 var(--dl-space-heading)}
+.ks-competition-tabs button{border:0;border-bottom:2px solid transparent;background:none;padding:0 0 14px;color:var(--dl-text-body);font:inherit;font-size:var(--dl-type-support);cursor:pointer}
+.ks-competition-tabs button[aria-selected=true]{border-bottom-color:var(--track-ink);font-weight:600}
+.ks-competition-tabs button:focus-visible{outline:2px solid var(--track-ink);outline-offset:4px}
+@media(max-width:767px){.ks-competition-tabs{justify-content:flex-start;gap:24px;overflow-x:auto}.ks-competition-tabs button{flex:0 0 auto;font-size:var(--dl-type-ui)}}
+
+.ks-benchmark-slide h2 .hero-name {
+  display: block;
+  font-style: normal;
+}
+.ks-benchmark-metrics .ks-metric-number {
+  font-size: inherit;
+  line-height: inherit;
+  font-variant-numeric: tabular-nums;
+}
+.ks-benchmark-metrics [data-count] {
+  display: inline-block;
+  min-width: 2ch;
+  font: inherit;
+}
+.ks-benchmark-metrics [data-count][aria-hidden] { color: inherit; }
+.ks-benchmark-metrics > div:nth-child(3) [data-count] { min-width: 3ch; }
+.ks-benchmark-metrics > div:last-child [data-count] { min-width: 1ch; }
+@media (prefers-reduced-motion: no-preference) {
+  .ks-benchmark-slide.is-active .ks-metric-number {
+    animation: ks-metric-appear 420ms ease-out both;
+  }
+}
+@keyframes ks-metric-appear {
+  from { opacity: .35; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.ks-metric-number { display: inline-block; }
+
+:is(.ks-competition-card, .ks-competition-tabs button) {
+  --track-ink: var(--dl-text-brand);
+  --track-tint: #eff5ff;
+}
+:is(.ks-competition-card[data-track="clike"], .ks-competition-tabs [data-competition-tab="clike"]) {
+  --track-ink: #147348;
+  --track-tint: #eef7f2;
+}
+:is(.ks-competition-card[data-track="ai4s"], .ks-competition-tabs [data-competition-tab="ai4s"]) {
+  --track-ink: #6942b3;
+  --track-tint: #f5f0fc;
+}
+.ks-competition-tabs button::before {
+  content: "";
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-inline-end: var(--dl-space-small);
+  border-radius: 50%;
+  background: var(--track-ink);
+  vertical-align: .12em;
+}
+.ks-competition-card {
+  position: relative;
+  overflow: hidden;
+  container-type: inline-size;
+  background: linear-gradient(180deg, var(--track-tint), var(--dl-canvas-white) 96px);
+}
+@layer deeplink-page-text {
+  html body.prd-strict.kernelswift main#main .ks-competition-tabs button[aria-selected="true"] {
+    color: var(--track-ink) !important;
+  }
+}
+.ks-competition-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: var(--dl-space-card);
+  width: 40px;
+  height: 3px;
+  border-radius: 0 0 3px 3px;
+  background: var(--track-ink);
+}
+.ks-competition-scores {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--dl-space-copy);
+  width: 100%;
+  margin: var(--dl-space-copy) 0;
+}
+.ks-competition-scores > span {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--dl-card-outline);
+  font-size: var(--dl-type-caption);
+  line-height: 1.45;
+}
+.ks-competition-scores b { font-weight: 400; white-space: nowrap; }
+@container (max-width: 195px) {
+  .ks-competition-scores { grid-template-columns: minmax(0, 1fr); }
+}
+.ks-competition-scores strong {
+  font-size: var(--dl-type-ui);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.ks-competition-card > a {
+  align-self: stretch;
+  margin-top: auto;
+  padding-top: var(--dl-space-copy);
+  font-size: var(--dl-type-ui);
+  font-weight: 600;
+}
+.ks-competition-card > a:hover { text-decoration: underline; }
+
+@layer deeplink-page-text {
+  html body.prd-strict.kernelswift main#main .ks-benchmark-slide h2 .hero-name,
+  html body.prd-strict.kernelswift main#main .ks-benchmark-metrics strong .ks-metric-number,
+  html body.prd-strict.kernelswift main#main .ks-benchmark-metrics strong [data-count] {
+    color: var(--dl-text-brand) !important;
+  }
+  html body.prd-strict.kernelswift main#main .ks-competition-scores b {
+    color: var(--dl-text-muted) !important;
+  }
+}
+
+/* Keep the eight-character headline on one line inside the responsive copy column. */
+html body.prd-strict.kernelswift main#main .light-tech-hero .hero-copy {
+  container-type: inline-size;
+}
+@layer deeplink-page-text {
+  html body.prd-strict.kernelswift main#main .light-tech-hero .ks-hero-slide .hero-name {
+    font-size: clamp(20px, 2vw, 28px) !important;
+  }
+  html body.prd-strict.kernelswift main#main .light-tech-hero .ks-hero-slide h1 strong {
+    font-size: min(1em, 12cqi) !important;
+    white-space: nowrap;
+  }
+  html body.prd-strict.kernelswift main#main .ks-competition-scores strong {
+    color: var(--dl-text-heading) !important;
+  }
+}
+
+/* Ordinary sections use the documented white and light-gray surfaces. */
+html body.prd-strict.kernelswift main#main > :is(#compatibility, #operators, #scenarios, #access) {
+  background: var(--dl-canvas-white) !important;
+}
+html body.prd-strict.kernelswift main#main > :is(#features, #competition-showcase, #evolution, #ecosystem) {
+  background: var(--dl-canvas-alternate, #f9fafb) !important;
+}

@@ -4,6 +4,7 @@ mobileToggle?.addEventListener('click',()=>{const open=mobileToggle.getAttribute
 document.addEventListener('click',e=>{document.querySelectorAll('.nav-product[open]').forEach(d=>{if(!d.contains(e.target))d.open=false;});});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){document.querySelectorAll('.nav-product[open]').forEach(d=>d.open=false);document.querySelector('.main-nav')?.classList.remove('open');mobileToggle?.setAttribute('aria-expanded','false');}});
 document.querySelectorAll('[role=tablist]').forEach(list=>{
+ if(list.classList.contains('ks-competition-tabs'))return;
  const tabs=[...list.querySelectorAll('[role=tab]')];
  const hoverScenes=document.body.classList.contains('kernelswift')&&!!list.closest('#scenarios');
  const activate=tab=>{tabs.forEach(t=>{const selected=t===tab;t.setAttribute('aria-selected',String(selected));t.tabIndex=selected?0:-1;document.getElementById(t.getAttribute('aria-controls')).hidden=!selected;const description=t.querySelector('.feature-description');if(description)description.hidden=!selected;});};

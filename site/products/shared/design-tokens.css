@@ -1,0 +1,59 @@
+/* DeepLink redesign design tokens. Edit this source, then run scripts/sync_design_tokens.py. */
+:root {
+  /* Typography and text roles */
+  --dl-font-sans: -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  --dl-type-hero: 56px;
+  --dl-type-section: 32px;
+  --dl-type-subsection: 24px;
+  --dl-type-card: 20px;
+  --dl-type-tab: 20px;
+  --dl-type-lead: 18px;
+  --dl-type-support: 16px;
+  --dl-type-body: 16px;
+  --dl-type-ui: 14px;
+  --dl-type-caption: 12px;
+  --dl-text-heading: #1f2329;
+  --dl-text-body: #444444;
+  --dl-text-muted: #737373;
+  --dl-text-brand: #0d53de;
+  --dl-text-inverse: #ffffff;
+
+  /* Layout roles */
+  --dl-content-max: 1200px;
+  --dl-space-section: 96px;
+  --dl-space-heading: 48px;
+  --dl-space-card: 32px;
+  --dl-space-grid: 24px;
+  --dl-space-copy: 16px;
+  --dl-space-small: 8px;
+
+  /* Surfaces and card treatments */
+  --dl-canvas-white: #fff;
+  --dl-canvas-alternate: #f9fafb;
+  --dl-canvas-blue: #f5f8fd;
+  --dl-card-radius: 16px;
+  --dl-card-radius-small: 12px;
+  --dl-card-outline: #e3ecf8;
+  --dl-card-tint: linear-gradient(180deg,#fcfdff 0%,#eff5ff 100%);
+  --dl-card-white: linear-gradient(180deg,#ffffff 0%,#fbfdff 100%);
+  --dl-card-inner: linear-gradient(180deg,#f8fbff 0%,#eaf2ff 100%);
+  --dl-card-shadow: 0 8px 24px rgba(42,77,132,.045);
+  --dl-card-highlight: inset 0 1px 0 rgba(255,255,255,.95);
+}
+
+@media (max-width: 768px) {
+  :root {
+    --dl-type-hero: 32px;
+    --dl-type-section: 24px;
+    --dl-type-subsection: 20px;
+    --dl-type-lead: 16px;
+    --dl-type-support: 14px;
+    --dl-type-ui: 13px;
+    --dl-space-section: 64px;
+    --dl-space-heading: 32px;
+    --dl-space-card: 24px;
+    --dl-space-grid: 16px;
+    --dl-card-radius: 14px;
+    --dl-card-radius-small: 10px;
+  }
+}

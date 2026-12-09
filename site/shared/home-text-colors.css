@@ -2,11 +2,6 @@
    A named layer lets these semantic roles take precedence over older unlayered !important colors. */
 @layer deeplink-home-text {
   body:has(.home-v2) {
-    --dl-text-heading:#1f2329;
-    --dl-text-body:#444444;
-    --dl-text-muted:#737373;
-    --dl-text-brand:#0d53de;
-    --dl-text-inverse:#ffffff;
     --dl-home-text-heading:var(--dl-text-heading);
     --dl-home-text-body:var(--dl-text-body);
     --dl-home-text-muted:var(--dl-text-muted);
