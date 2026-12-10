@@ -5,6 +5,39 @@ html body.kernelswift .ks-hero-controls{position:absolute;left:50%;bottom:22px;t
 .ks-benchmark-slide h2{font-size:clamp(30px,3vw,44px);line-height:1.2;color:var(--dl-text-heading);margin:12px 0 20px}
 .ks-benchmark-lead,.ks-benchmark-value{font-size:16px;line-height:1.8;color:var(--dl-text-body)}
 .ks-benchmark-value{margin-top:12px}
+
+/* 算子说明屏文案层级：眉标 → 标题 → slogan → 正文 → CTA */
+.ks-benchmark-slide .ks-benchmark-eyebrow{
+  margin:0 0 6px;
+  font-size:var(--dl-type-caption);
+  font-weight:600;
+  letter-spacing:.14em;
+  line-height:1.4;
+  color:var(--dl-text-brand);
+}
+.ks-benchmark-slide .ks-benchmark-slogan{
+  display:flex;align-items:center;flex-wrap:wrap;
+  gap:0 12px;
+  margin:4px 0 0;
+  font-size:clamp(17px,1.25vw,19px);
+  font-weight:600;
+  line-height:1.55;
+  letter-spacing:.01em;
+  color:var(--dl-text-heading);
+}
+.ks-benchmark-slide .ks-benchmark-slogan-divider{
+  flex:0 0 auto;
+  width:1px;height:1em;
+  background:currentColor;opacity:.42;
+}
+.ks-benchmark-slide .ks-benchmark-lead{margin-top:16px}
+@media(max-width:767px){
+  .ks-benchmark-slide .ks-benchmark-eyebrow{letter-spacing:.1em;margin-bottom:2px}
+  .ks-benchmark-slide .ks-benchmark-slogan{font-size:17px;row-gap:2px;margin-top:2px;gap:0 10px}
+  .ks-benchmark-slide .ks-benchmark-slogan-divider{display:none}
+  .ks-benchmark-slide .ks-benchmark-slogan-sub{flex:1 1 100%}
+  .ks-benchmark-slide .ks-benchmark-lead{margin-top:12px}
+}
 .ks-benchmark-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 .ks-benchmark-tags span{background:#fff9;border:1px solid var(--dl-card-outline);border-radius:20px;padding:5px 12px;color:var(--dl-text-brand);font-size:13px}
 .ks-benchmark-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
